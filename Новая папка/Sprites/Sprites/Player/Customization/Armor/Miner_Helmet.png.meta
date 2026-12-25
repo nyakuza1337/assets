@@ -1,0 +1,4903 @@
+fileFormatVersion: 2
+guid: 5eb7f8b2dda1c394f8b06139501702e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5427332429654893754
+    second: Miner_Helmet_0
+  - first:
+      213: 8872157670979797091
+    second: Miner_Helmet_1
+  - first:
+      213: 6453352973498139121
+    second: Miner_Helmet_2
+  - first:
+      213: 5883066342601125436
+    second: Miner_Helmet_3
+  - first:
+      213: 2338823625855397098
+    second: Miner_Helmet_4
+  - first:
+      213: -3113966990632595260
+    second: Miner_Helmet_5
+  - first:
+      213: 9039441821211772398
+    second: Miner_Helmet_6
+  - first:
+      213: -2155061467633007855
+    second: Miner_Helmet_7
+  - first:
+      213: 5000378907739252563
+    second: Miner_Helmet_8
+  - first:
+      213: -1659948504402279110
+    second: Miner_Helmet_9
+  - first:
+      213: -1644031038254894133
+    second: Miner_Helmet_10
+  - first:
+      213: 2195306121577259033
+    second: Miner_Helmet_11
+  - first:
+      213: -3518609687463645826
+    second: Miner_Helmet_12
+  - first:
+      213: 5970177492803356549
+    second: Miner_Helmet_13
+  - first:
+      213: -1493168994519334080
+    second: Miner_Helmet_14
+  - first:
+      213: 7076221468940357367
+    second: Miner_Helmet_15
+  - first:
+      213: -7321478568961829268
+    second: Miner_Helmet_16
+  - first:
+      213: -4708920569930396360
+    second: Miner_Helmet_17
+  - first:
+      213: 7890614264769859617
+    second: Miner_Helmet_18
+  - first:
+      213: 6280783283871551976
+    second: Miner_Helmet_19
+  - first:
+      213: 7956508702774134173
+    second: Miner_Helmet_20
+  - first:
+      213: 270408175591805301
+    second: Miner_Helmet_21
+  - first:
+      213: 3403535856711238189
+    second: Miner_Helmet_22
+  - first:
+      213: 7971439245626638698
+    second: Miner_Helmet_23
+  - first:
+      213: 4381987591457971178
+    second: Miner_Helmet_24
+  - first:
+      213: -3533203438951045002
+    second: Miner_Helmet_25
+  - first:
+      213: -8394341573381762548
+    second: Miner_Helmet_26
+  - first:
+      213: 3021629164613468788
+    second: Miner_Helmet_27
+  - first:
+      213: 8661390191292390855
+    second: Miner_Helmet_28
+  - first:
+      213: 1695978846686863776
+    second: Miner_Helmet_29
+  - first:
+      213: -2060674672579303283
+    second: Miner_Helmet_30
+  - first:
+      213: 6771816145340342548
+    second: Miner_Helmet_31
+  - first:
+      213: 6660793012297690573
+    second: Miner_Helmet_32
+  - first:
+      213: 4228957854315630969
+    second: Miner_Helmet_33
+  - first:
+      213: 3384305638389307657
+    second: Miner_Helmet_34
+  - first:
+      213: 4042692842645267151
+    second: Miner_Helmet_35
+  - first:
+      213: 5317516329098677380
+    second: Miner_Helmet_36
+  - first:
+      213: 3009147025756908006
+    second: Miner_Helmet_37
+  - first:
+      213: 5077310697210306910
+    second: Miner_Helmet_38
+  - first:
+      213: 1483571640013063819
+    second: Miner_Helmet_39
+  - first:
+      213: 7749556195466001920
+    second: Miner_Helmet_40
+  - first:
+      213: -6327624584164530976
+    second: Miner_Helmet_41
+  - first:
+      213: 2012078794795723866
+    second: Miner_Helmet_42
+  - first:
+      213: 3897803252913553308
+    second: Miner_Helmet_43
+  - first:
+      213: 7366435240621127181
+    second: Miner_Helmet_44
+  - first:
+      213: 7465755478682805377
+    second: Miner_Helmet_45
+  - first:
+      213: 8288250180030031114
+    second: Miner_Helmet_46
+  - first:
+      213: -5170673197610076264
+    second: Miner_Helmet_47
+  - first:
+      213: 2923849204758161387
+    second: Miner_Helmet_48
+  - first:
+      213: 8287963644841038146
+    second: Miner_Helmet_49
+  - first:
+      213: -1191447122229485453
+    second: Miner_Helmet_50
+  - first:
+      213: 3416412868558661484
+    second: Miner_Helmet_51
+  - first:
+      213: -8156244187814759646
+    second: Miner_Helmet_52
+  - first:
+      213: -8528514080133367634
+    second: Miner_Helmet_53
+  - first:
+      213: -3323253641592445017
+    second: Miner_Helmet_54
+  - first:
+      213: 8580220084576195973
+    second: Miner_Helmet_55
+  - first:
+      213: 8126693100319023418
+    second: Miner_Helmet_56
+  - first:
+      213: 496596072722331234
+    second: Miner_Helmet_57
+  - first:
+      213: -7907530274663851266
+    second: Miner_Helmet_58
+  - first:
+      213: -7679779892714008564
+    second: Miner_Helmet_59
+  - first:
+      213: -1799001813041177814
+    second: Miner_Helmet_60
+  - first:
+      213: 476479736488976787
+    second: Miner_Helmet_61
+  - first:
+      213: -8969751678868602035
+    second: Miner_Helmet_62
+  - first:
+      213: -4567324420189223050
+    second: Miner_Helmet_63
+  - first:
+      213: -6237587365769182320
+    second: Miner_Helmet_64
+  - first:
+      213: 3968547129561886898
+    second: Miner_Helmet_65
+  - first:
+      213: 6674099036065818800
+    second: Miner_Helmet_66
+  - first:
+      213: -81754408488511075
+    second: Miner_Helmet_67
+  - first:
+      213: -247202712899638418
+    second: Miner_Helmet_68
+  - first:
+      213: 5423033172875587445
+    second: Miner_Helmet_69
+  - first:
+      213: 2999674948697567906
+    second: Miner_Helmet_70
+  - first:
+      213: 6946106398795678055
+    second: Miner_Helmet_71
+  - first:
+      213: -8981395823813309986
+    second: Miner_Helmet_72
+  - first:
+      213: 5336171431518612450
+    second: Miner_Helmet_73
+  - first:
+      213: -4401128361898484763
+    second: Miner_Helmet_74
+  - first:
+      213: -7236015031493204203
+    second: Miner_Helmet_75
+  - first:
+      213: -5664601223286075524
+    second: Miner_Helmet_76
+  - first:
+      213: 1157432246210604247
+    second: Miner_Helmet_77
+  - first:
+      213: 5048194314934056308
+    second: Miner_Helmet_78
+  - first:
+      213: 1621738223658847010
+    second: Miner_Helmet_79
+  - first:
+      213: 1923753948544036728
+    second: Miner_Helmet_80
+  - first:
+      213: 6352164721521798912
+    second: Miner_Helmet_81
+  - first:
+      213: -6204003555735302199
+    second: Miner_Helmet_82
+  - first:
+      213: -8344695717471365952
+    second: Miner_Helmet_83
+  - first:
+      213: -6038152902533524416
+    second: Miner_Helmet_84
+  - first:
+      213: 1062597633268701766
+    second: Miner_Helmet_85
+  - first:
+      213: -7219697140926586018
+    second: Miner_Helmet_86
+  - first:
+      213: 5817092666457192329
+    second: Miner_Helmet_87
+  - first:
+      213: 1424692036192762705
+    second: Miner_Helmet_88
+  - first:
+      213: 6629727720214989022
+    second: Miner_Helmet_89
+  - first:
+      213: -1098217745554822968
+    second: Miner_Helmet_90
+  - first:
+      213: 6606306002376840317
+    second: Miner_Helmet_91
+  - first:
+      213: -6219603694392003600
+    second: Miner_Helmet_92
+  - first:
+      213: 5917611983264820697
+    second: Miner_Helmet_93
+  - first:
+      213: 2509445827411386697
+    second: Miner_Helmet_94
+  - first:
+      213: -72846021434037634
+    second: Miner_Helmet_95
+  - first:
+      213: 401836233509197846
+    second: Miner_Helmet_96
+  - first:
+      213: -7883756520993689187
+    second: Miner_Helmet_97
+  - first:
+      213: 1148269741978502078
+    second: Miner_Helmet_98
+  - first:
+      213: 3094721517419752816
+    second: Miner_Helmet_99
+  - first:
+      213: -4270762993304908295
+    second: Miner_Helmet_100
+  - first:
+      213: -7562545093780981945
+    second: Miner_Helmet_101
+  - first:
+      213: -4289009969574085962
+    second: Miner_Helmet_102
+  - first:
+      213: 440797415360501976
+    second: Miner_Helmet_103
+  - first:
+      213: -3381097334762112291
+    second: Miner_Helmet_104
+  - first:
+      213: 6383943220681925969
+    second: Miner_Helmet_105
+  - first:
+      213: -3081031582828360557
+    second: Miner_Helmet_106
+  - first:
+      213: 7969520433029354854
+    second: Miner_Helmet_107
+  - first:
+      213: -5588946958103687308
+    second: Miner_Helmet_108
+  - first:
+      213: 331012388634807214
+    second: Miner_Helmet_109
+  - first:
+      213: 6639430918577495630
+    second: Miner_Helmet_110
+  - first:
+      213: 1994450667330324414
+    second: Miner_Helmet_111
+  - first:
+      213: -2348897802976012526
+    second: Miner_Helmet_112
+  - first:
+      213: -5329593978086019754
+    second: Miner_Helmet_113
+  - first:
+      213: -1687900291401282055
+    second: Miner_Helmet_114
+  - first:
+      213: -1414560299320383705
+    second: Miner_Helmet_115
+  - first:
+      213: -7059056961211848444
+    second: Miner_Helmet_116
+  - first:
+      213: 5625202333112921883
+    second: Miner_Helmet_117
+  - first:
+      213: -1217489652952088688
+    second: Miner_Helmet_118
+  - first:
+      213: 1585757057583346252
+    second: Miner_Helmet_119
+  - first:
+      213: 5864933544701402250
+    second: Miner_Helmet_120
+  - first:
+      213: 235139785352573504
+    second: Miner_Helmet_121
+  - first:
+      213: 4849701496217118253
+    second: Miner_Helmet_122
+  - first:
+      213: 8590851726160931260
+    second: Miner_Helmet_123
+  - first:
+      213: -416044037341775341
+    second: Miner_Helmet_124
+  - first:
+      213: 4338963874477375561
+    second: Miner_Helmet_125
+  - first:
+      213: 8459046261473568451
+    second: Miner_Helmet_126
+  - first:
+      213: -6776185100528890962
+    second: Miner_Helmet_127
+  - first:
+      213: 7623835324644464608
+    second: Miner_Helmet_128
+  - first:
+      213: -5444779838870997652
+    second: Miner_Helmet_129
+  - first:
+      213: -5091305317603045486
+    second: Miner_Helmet_130
+  - first:
+      213: -1248733986364471480
+    second: Miner_Helmet_131
+  - first:
+      213: -2965574515189161160
+    second: Miner_Helmet_132
+  - first:
+      213: -3592246341483404494
+    second: Miner_Helmet_133
+  - first:
+      213: -623552489835299068
+    second: Miner_Helmet_134
+  - first:
+      213: -9076739233699304623
+    second: Miner_Helmet_135
+  - first:
+      213: 8798786488457757439
+    second: Miner_Helmet_136
+  - first:
+      213: -4002269095832694646
+    second: Miner_Helmet_137
+  - first:
+      213: 7994269103301925221
+    second: Miner_Helmet_138
+  - first:
+      213: 9133926197017535231
+    second: Miner_Helmet_139
+  - first:
+      213: -1294296661046255386
+    second: Miner_Helmet_140
+  - first:
+      213: 6603655473775553954
+    second: Miner_Helmet_141
+  - first:
+      213: 4960368141305520447
+    second: Miner_Helmet_142
+  - first:
+      213: -7669454869146954242
+    second: Miner_Helmet_143
+  - first:
+      213: -5557411724191751396
+    second: Miner_Helmet_144
+  - first:
+      213: -5538842817231504305
+    second: Miner_Helmet_145
+  - first:
+      213: -3617038605601361948
+    second: Miner_Helmet_146
+  - first:
+      213: 5997336743594165452
+    second: Miner_Helmet_147
+  - first:
+      213: 3719736349161424388
+    second: Miner_Helmet_148
+  - first:
+      213: 2310447303287264187
+    second: Miner_Helmet_149
+  - first:
+      213: -6045050027443314807
+    second: Miner_Helmet_150
+  - first:
+      213: 8717868098085687465
+    second: Miner_Helmet_151
+  - first:
+      213: 713194534724800324
+    second: Miner_Helmet_152
+  - first:
+      213: 6100110996549694349
+    second: Miner_Helmet_153
+  - first:
+      213: 7190668815027031790
+    second: Miner_Helmet_154
+  - first:
+      213: 3806024197700363324
+    second: Miner_Helmet_155
+  - first:
+      213: 4148959059838717398
+    second: Miner_Helmet_156
+  - first:
+      213: 77851018185621107
+    second: Miner_Helmet_157
+  - first:
+      213: 8657078353161850052
+    second: Miner_Helmet_158
+  - first:
+      213: 4306193275605769731
+    second: Miner_Helmet_159
+  - first:
+      213: 7459357686603234161
+    second: Miner_Helmet_160
+  - first:
+      213: 6426552219132037207
+    second: Miner_Helmet_161
+  - first:
+      213: 3314160754962465764
+    second: Miner_Helmet_162
+  - first:
+      213: 591700982386624489
+    second: Miner_Helmet_163
+  - first:
+      213: 8188929250240766384
+    second: Miner_Helmet_164
+  - first:
+      213: -8948044565738737809
+    second: Miner_Helmet_165
+  - first:
+      213: -3655110956790258196
+    second: Miner_Helmet_166
+  - first:
+      213: 6594871070105867471
+    second: Miner_Helmet_167
+  - first:
+      213: -7024967464223151214
+    second: Miner_Helmet_168
+  - first:
+      213: 8410175652339358098
+    second: Miner_Helmet_169
+  - first:
+      213: -6711873540677522886
+    second: Miner_Helmet_170
+  - first:
+      213: -7508885918087645527
+    second: Miner_Helmet_171
+  - first:
+      213: 1429050258676258445
+    second: Miner_Helmet_172
+  - first:
+      213: -6860254638840529296
+    second: Miner_Helmet_173
+  - first:
+      213: -6373205470139089122
+    second: Miner_Helmet_174
+  - first:
+      213: 7526292857486089351
+    second: Miner_Helmet_175
+  - first:
+      213: 6618770346287407146
+    second: Miner_Helmet_176
+  - first:
+      213: -8255519742468672295
+    second: Miner_Helmet_177
+  - first:
+      213: 6533546420106366565
+    second: Miner_Helmet_178
+  - first:
+      213: -2160075568297290156
+    second: Miner_Helmet_179
+  - first:
+      213: -1032595355045174535
+    second: Miner_Helmet_180
+  - first:
+      213: -3939060545899794100
+    second: Miner_Helmet_181
+  - first:
+      213: 4844303833349656858
+    second: Miner_Helmet_182
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Miner_Helmet_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 365
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b567419ed3ea4b0800000000000000
+      internalID: -5427332429654893754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 364
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3600202256c302b70800000000000000
+      internalID: 8872157670979797091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 364
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1419b865aee8950800000000000000
+      internalID: 6453352973498139121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_3
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 363
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eebc43ba9d4a150800000000000000
+      internalID: 5883066342601125436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_4
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 362
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aece66332bb257020800000000000000
+      internalID: 2338823625855397098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 365
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c05d014587f8c4d0800000000000000
+      internalID: -3113966990632595260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_6
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 365
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee54321817c827d70800000000000000
+      internalID: 9039441821211772398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_7
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 364
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1134a90630fa712e0800000000000000
+      internalID: -2155061467633007855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_8
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 365
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357672a9f1ae46540800000000000000
+      internalID: 5000378907739252563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_9
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 356
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3549a941ada6f8e0800000000000000
+      internalID: -1659948504402279110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_10
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 361
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3b91d2b7a3f29e0800000000000000
+      internalID: -1644031038254894133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_11
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 353
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9106add494b477e10800000000000000
+      internalID: 2195306121577259033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_12
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 364
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d2b73b1236b2fc0800000000000000
+      internalID: -3518609687463645826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_13
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 363
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58783906cc45ad250800000000000000
+      internalID: 5970177492803356549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_14
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 363
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0434c0ce5b2374be0800000000000000
+      internalID: -1493168994519334080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_15
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 365
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fece204fe9c33260800000000000000
+      internalID: 7076221468940357367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 332
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66156a4802e46a90800000000000000
+      internalID: -7321478568961829268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_17
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 332
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dc4c9c0bd86aeb0800000000000000
+      internalID: -4708920569930396360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_18
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 321
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120dc371ed7118d60800000000000000
+      internalID: 7890614264769859617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_19
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 321
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e11062ae13d92750800000000000000
+      internalID: 6280783283871551976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_20
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 321
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95082182823b6e60800000000000000
+      internalID: 7956508702774134173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 332
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571d2829dcea0c300800000000000000
+      internalID: 270408175591805301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_22
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 331
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22049734d9cb3f20800000000000000
+      internalID: 3403535856711238189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_23
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 331
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a610f2862cd30ae60800000000000000
+      internalID: 7971439245626638698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_24
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 332
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb95076f72ffcc30800000000000000
+      internalID: 4381987591457971178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_25
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 332
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6786226213a87fec0800000000000000
+      internalID: -3533203438951045002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_26
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 332
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02594b60de418b80800000000000000
+      internalID: -8394341573381762548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_27
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 327
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4720fb747bbfee920800000000000000
+      internalID: 3021629164613468788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 299
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd190d2d70733870800000000000000
+      internalID: 8661390191292390855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 292
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1e85f76c3598710800000000000000
+      internalID: 1695978846686863776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_30
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 300
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88244f9d430763e0800000000000000
+      internalID: -2060674672579303283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_31
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 299
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4112443d7e25afd50800000000000000
+      internalID: 6771816145340342548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_32
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 297
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd686c44f3ef6c50800000000000000
+      internalID: 6660793012297690573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_33
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 301
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971d49433c640ba30800000000000000
+      internalID: 4228957854315630969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_34
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 300
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909db8b1c0877fe20800000000000000
+      internalID: 3384305638389307657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_35
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 300
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2a2e5a8b78a1830800000000000000
+      internalID: 4042692842645267151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_36
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 300
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c044b8dec9bc940800000000000000
+      internalID: 5317516329098677380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_37
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 301
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9e92bd643a2c920800000000000000
+      internalID: 3009147025756908006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_38
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 300
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51e289ad2b367640800000000000000
+      internalID: 5077310697210306910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_39
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 300
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8682d9db84b69410800000000000000
+      internalID: 1483571640013063819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_40
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 301
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ebda50d44fb8b60800000000000000
+      internalID: 7749556195466001920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_41
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 302
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e428d447f2cf28a0800000000000000
+      internalID: -6327624584164530976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_42
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 301
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c25efd0075ceb10800000000000000
+      internalID: 2012078794795723866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_43
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 301
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f36463867c71630800000000000000
+      internalID: 3897803252913553308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_44
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 268
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06342282d5da3660800000000000000
+      internalID: 7366435240621127181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_45
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 269
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184a0d67d01bb9760800000000000000
+      internalID: 7465755478682805377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_46
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 268
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05e14e20a7c50370800000000000000
+      internalID: 8288250180030031114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_47
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 268
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89771d64f141e38b0800000000000000
+      internalID: -5170673197610076264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_48
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 269
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be72b6a4c59939820800000000000000
+      internalID: 2923849204758161387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_49
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 270
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2411a120603c40370800000000000000
+      internalID: 8287963644841038146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_50
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 269
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370a9d6a721277fe0800000000000000
+      internalID: -1191447122229485453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_51
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 269
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67238c2769896f20800000000000000
+      internalID: 3416412868558661484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_52
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 269
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223f4f3ff133fce80800000000000000
+      internalID: -8156244187814759646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_53
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 270
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8bbbf41a1a4a980800000000000000
+      internalID: -8528514080133367634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_54
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 269
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7eb5a9b6e61e1d0800000000000000
+      internalID: -3323253641592445017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_55
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 269
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58516dbf4b0131770800000000000000
+      internalID: 8580220084576195973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_56
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 270
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3122235150d7c070800000000000000
+      internalID: 8126693100319023418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_57
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 271
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266f77f3f7344e600800000000000000
+      internalID: 496596072722331234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_58
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 270
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa93007c1fc24290800000000000000
+      internalID: -7907530274663851266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_59
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 270
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00189570e0fb6590800000000000000
+      internalID: -7679779892714008564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_60
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 237
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b956fe169a807e0800000000000000
+      internalID: -1799001813041177814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_61
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 238
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391e81cbbcbcc9600800000000000000
+      internalID: 476479736488976787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_62
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 237
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43c2913f5a058380800000000000000
+      internalID: -8969751678868602035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_63
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 237
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67787a873aa9d90c0800000000000000
+      internalID: -4567324420189223050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_64
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 238
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0930dd7c653af69a0800000000000000
+      internalID: -6237587365769182320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_65
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 239
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0beeb869c131730800000000000000
+      internalID: 3968547129561886898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_66
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 238
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8ea7066b92f9c50800000000000000
+      internalID: 6674099036065818800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_67
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 238
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9958337ccc8ddef0800000000000000
+      internalID: -81754408488511075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_68
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 235
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6baa1e3172c19cf0800000000000000
+      internalID: -247202712899638418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_69
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 236
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fa86230fb724b40800000000000000
+      internalID: 5423033172875587445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_70
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 235
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2b1ce097cf0a920800000000000000
+      internalID: 2999674948697567906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_71
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 235
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761c848b7f6856060800000000000000
+      internalID: 6946106398795678055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_72
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 236
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed94e6e651cab5380800000000000000
+      internalID: -8981395823813309986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_73
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 237
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb214c05a3ed0a40800000000000000
+      internalID: 5336171431518612450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_74
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 236
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebd422b21d0ce2c0800000000000000
+      internalID: -4401128361898484763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_75
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 236
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517e57abaa2849b90800000000000000
+      internalID: -7236015031493204203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_76
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 203
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f4ac3233b4361b0800000000000000
+      internalID: -5664601223286075524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_77
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 204
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc27fede76001010800000000000000
+      internalID: 1157432246210604247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_78
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 203
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4757ac2abf9ce0640800000000000000
+      internalID: 5048194314934056308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_79
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 203
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bcbd37252918610800000000000000
+      internalID: 1621738223658847010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_80
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 204
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fe832160c82ba10800000000000000
+      internalID: 1923753948544036728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_81
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 205
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f2315b82c672850800000000000000
+      internalID: 6352164721521798912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_82
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 204
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf0323e2a3f6e9a0800000000000000
+      internalID: -6204003555735302199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_83
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 204
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c45561057fa13c80800000000000000
+      internalID: -8344695717471365952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_84
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 205
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044def83deb243ca0800000000000000
+      internalID: -6038152902533524416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_85
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 206
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ad626eaea1fbe00800000000000000
+      internalID: 1062597633268701766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_86
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 205
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53ea21b3bb7ecb90800000000000000
+      internalID: -7219697140926586018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_87
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 205
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987f5b9b5f67ab050800000000000000
+      internalID: 5817092666457192329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_88
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 207
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bf89bcbd585c310800000000000000
+      internalID: 1424692036192762705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_89
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 207
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed889f85c36810c50800000000000000
+      internalID: 6629727720214989022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_90
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 207
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8ac2e67c852c0f0800000000000000
+      internalID: -1098217745554822968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_91
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 206
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74d335be405eab50800000000000000
+      internalID: 6606306002376840317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_92
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 173
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3be0094678fa9a0800000000000000
+      internalID: -6219603694392003600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_93
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 174
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd2815feb49f1250800000000000000
+      internalID: 5917611983264820697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_94
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 173
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94121f53fa753d220800000000000000
+      internalID: 2509445827411386697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_95
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 173
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7aaf11fde23dfef0800000000000000
+      internalID: -72846021434037634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_96
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 174
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6185234eceb939500800000000000000
+      internalID: 401836233509197846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_97
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 175
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91708ec635479290800000000000000
+      internalID: -7883756520993689187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_98
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 174
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb345fc1f397fef00800000000000000
+      internalID: 1148269741978502078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_99
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 174
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07def84d2d8a2fa20800000000000000
+      internalID: 3094721517419752816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_100
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 172
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd4d206fa33bb4c0800000000000000
+      internalID: -4270762993304908295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_101
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 173
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747bf472e417c0790800000000000000
+      internalID: -7562545093780981945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_102
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 172
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba7d6528206a74c0800000000000000
+      internalID: -4289009969574085962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_103
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 172
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d81970f9e60e1600800000000000000
+      internalID: 440797415360501976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_104
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 174
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddafb7a43ede311d0800000000000000
+      internalID: -3381097334762112291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_105
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 174
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155620f1982589850800000000000000
+      internalID: 6383943220681925969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_106
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 174
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c81c3791afd35d0800000000000000
+      internalID: -3081031582828360557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_107
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 173
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6659ee80c9c699e60800000000000000
+      internalID: 7969520433029354854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_108
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 140
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fcab56a521072b0800000000000000
+      internalID: -5588946958103687308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_109
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 141
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabc4d0830ef79400800000000000000
+      internalID: 331012388634807214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_110
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 140
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e9e844e3ff32c50800000000000000
+      internalID: 6639430918577495630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_111
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 140
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7c34c9056bdab10800000000000000
+      internalID: 1994450667330324414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_112
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 141
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2175be7a4e9076fd0800000000000000
+      internalID: -2348897802976012526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_113
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 142
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d2f1ba38a7906b0800000000000000
+      internalID: -5329593978086019754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_114
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 141
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd8fbab0af5398e0800000000000000
+      internalID: -1687900291401282055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_115
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 141
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72763a507e87e5ce0800000000000000
+      internalID: -1414560299320383705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_116
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 141
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40928b12811390e90800000000000000
+      internalID: -7059056961211848444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_117
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 142
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fe4e6e7bbb01e40800000000000000
+      internalID: 5625202333112921883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_118
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 141
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fb3167c9b9a1fe0800000000000000
+      internalID: -1217489652952088688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_119
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 141
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42f25564adb10610800000000000000
+      internalID: 1585757057583346252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_120
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 140
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c13333cfd646150800000000000000
+      internalID: 5864933544701402250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_121
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 141
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04270829362634300800000000000000
+      internalID: 235139785352573504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_122
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 140
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26a3b4e0d99d4340800000000000000
+      internalID: 4849701496217118253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_123
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 140
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9afdfe026d83770800000000000000
+      internalID: 8590851726160931260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_124
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 108
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31af25ff62ae93af0800000000000000
+      internalID: -416044037341775341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_125
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 109
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9400a7fa7a8173c30800000000000000
+      internalID: 4338963874477375561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_126
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 108
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c66ab1c1c1946570800000000000000
+      internalID: 8459046261473568451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_127
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 108
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab4ea68d8726f1a0800000000000000
+      internalID: -6776185100528890962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_128
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 108
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7128fb5dd4dc960800000000000000
+      internalID: 7623835324644464608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_129
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 109
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65b2ef85914074b0800000000000000
+      internalID: -5444779838870997652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_130
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 108
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f863dd9cc0859b0800000000000000
+      internalID: -5091305317603045486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_131
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 108
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847c9c33e0b9baee0800000000000000
+      internalID: -1248733986364471480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_132
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 107
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833e233d0b928d6d0800000000000000
+      internalID: -2965574515189161160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_133
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 108
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2336f262cf6c52ec0800000000000000
+      internalID: -3592246341483404494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_134
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 107
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f7e807052b857f0800000000000000
+      internalID: -623552489835299068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_135
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 107
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b6080f1c1f80280800000000000000
+      internalID: -9076739233699304623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_136
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 106
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2080b71b19b1a70800000000000000
+      internalID: 8798786488457757439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_137
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 107
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a805e5756751578c0800000000000000
+      internalID: -4002269095832694646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_138
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 106
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569113dd46951fe60800000000000000
+      internalID: 7994269103301925221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_139
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 106
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff26dd98b7932ce70800000000000000
+      internalID: 9133926197017535231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_140
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 74
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e02d545b0cb90ee0800000000000000
+      internalID: -1294296661046255386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_141
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 75
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ada47d6aa5e4ab50800000000000000
+      internalID: 6603655473775553954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_142
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 74
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f312ea91b84c6d440800000000000000
+      internalID: 4960368141305520447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_143
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 74
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef51b975e6f909590800000000000000
+      internalID: -7669454869146954242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_144
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 74
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13a5f43b7b10e2b0800000000000000
+      internalID: -5557411724191751396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_145
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 75
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c3134cdc31223b0800000000000000
+      internalID: -5538842817231504305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_146
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 74
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efa1465d82bdcdc0800000000000000
+      internalID: -3617038605601361948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_147
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 74
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc404583ef1da3350800000000000000
+      internalID: 5997336743594165452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_148
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 77
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40600e560882f9330800000000000000
+      internalID: 3719736349161424388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_149
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 78
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb352b0c49b501020800000000000000
+      internalID: 2310447303287264187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_150
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 77
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f96c0370bab1ca0800000000000000
+      internalID: -6045050027443314807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_151
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 77
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a09b1198d61cf870800000000000000
+      internalID: 8717868098085687465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_152
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 77
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f850296a6c5e900800000000000000
+      internalID: 713194534724800324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_153
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 78
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d837ccfa1a2f7a450800000000000000
+      internalID: 6100110996549694349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_154
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 77
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee4a2180336ac360800000000000000
+      internalID: 7190668815027031790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_155
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 77
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34a876b7d6b1d430800000000000000
+      internalID: 3806024197700363324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_156
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 46
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd43556840149930800000000000000
+      internalID: 4148959059838717398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_157
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 47
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e3b5ca615941100800000000000000
+      internalID: 77851018185621107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_158
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 46
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc8fe025ee142870800000000000000
+      internalID: 8657078353161850052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_159
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 46
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e58ae08fba2cb30800000000000000
+      internalID: 4306193275605769731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_160
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 46
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bb09a6b46f48760800000000000000
+      internalID: 7459357686603234161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_161
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 47
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7580dd7a133bf2950800000000000000
+      internalID: 6426552219132037207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_162
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 46
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e30410c5a34efd20800000000000000
+      internalID: 3314160754962465764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_163
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 46
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7876498e4263800800000000000000
+      internalID: 591700982386624489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_164
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1286b24cbe4a170800000000000000
+      internalID: 8188929250240766384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_165
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 45
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f27c050e822d380800000000000000
+      internalID: -8948044565738737809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_166
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5e0ed43ff664dc0800000000000000
+      internalID: -3655110956790258196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_167
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 44
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc419211c40b58b50800000000000000
+      internalID: 6594871070105867471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_168
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b6d48af4d428e90800000000000000
+      internalID: -7024967464223151214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_169
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 45
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29993506232f6b470800000000000000
+      internalID: 8410175652339358098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_170
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3aa2966392aad2a0800000000000000
+      internalID: -6711873540677522886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_171
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 44
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6f3719a041bc790800000000000000
+      internalID: -7508885918087645527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_172
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 13
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86149a83a105d310800000000000000
+      internalID: 1429050258676258445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_173
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 14
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e3f2fc0ca7bc0a0800000000000000
+      internalID: -6860254638840529296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_174
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 13
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f78cf3463dd87a0800000000000000
+      internalID: -6373205470139089122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_175
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 13
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c94065a73c27860800000000000000
+      internalID: 7526292857486089351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_176
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 13
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20a95cef889adb50800000000000000
+      internalID: 6618770346287407146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_177
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 14
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d43ee9a8808e6d80800000000000000
+      internalID: -8255519742468672295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_178
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 13
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e07f55ad1dbaa50800000000000000
+      internalID: 6533546420106366565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_179
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 13
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456d3a717bed502e0800000000000000
+      internalID: -2160075568297290156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_180
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 13
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f260d9defb7ba1f0800000000000000
+      internalID: -1032595355045174535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_181
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 12
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41f2e4bd45a559c0800000000000000
+      internalID: -3939060545899794100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Miner_Helmet_182
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 13
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a119ed29bac6a3340800000000000000
+      internalID: 4844303833349656858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: f428508814decf746b11f5f1db5dae00, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Miner_Helmet_0: -5427332429654893754
+      Miner_Helmet_1: 8872157670979797091
+      Miner_Helmet_10: -1644031038254894133
+      Miner_Helmet_100: -4270762993304908295
+      Miner_Helmet_101: -7562545093780981945
+      Miner_Helmet_102: -4289009969574085962
+      Miner_Helmet_103: 440797415360501976
+      Miner_Helmet_104: -3381097334762112291
+      Miner_Helmet_105: 6383943220681925969
+      Miner_Helmet_106: -3081031582828360557
+      Miner_Helmet_107: 7969520433029354854
+      Miner_Helmet_108: -5588946958103687308
+      Miner_Helmet_109: 331012388634807214
+      Miner_Helmet_11: 2195306121577259033
+      Miner_Helmet_110: 6639430918577495630
+      Miner_Helmet_111: 1994450667330324414
+      Miner_Helmet_112: -2348897802976012526
+      Miner_Helmet_113: -5329593978086019754
+      Miner_Helmet_114: -1687900291401282055
+      Miner_Helmet_115: -1414560299320383705
+      Miner_Helmet_116: -7059056961211848444
+      Miner_Helmet_117: 5625202333112921883
+      Miner_Helmet_118: -1217489652952088688
+      Miner_Helmet_119: 1585757057583346252
+      Miner_Helmet_12: -3518609687463645826
+      Miner_Helmet_120: 5864933544701402250
+      Miner_Helmet_121: 235139785352573504
+      Miner_Helmet_122: 4849701496217118253
+      Miner_Helmet_123: 8590851726160931260
+      Miner_Helmet_124: -416044037341775341
+      Miner_Helmet_125: 4338963874477375561
+      Miner_Helmet_126: 8459046261473568451
+      Miner_Helmet_127: -6776185100528890962
+      Miner_Helmet_128: 7623835324644464608
+      Miner_Helmet_129: -5444779838870997652
+      Miner_Helmet_13: 5970177492803356549
+      Miner_Helmet_130: -5091305317603045486
+      Miner_Helmet_131: -1248733986364471480
+      Miner_Helmet_132: -2965574515189161160
+      Miner_Helmet_133: -3592246341483404494
+      Miner_Helmet_134: -623552489835299068
+      Miner_Helmet_135: -9076739233699304623
+      Miner_Helmet_136: 8798786488457757439
+      Miner_Helmet_137: -4002269095832694646
+      Miner_Helmet_138: 7994269103301925221
+      Miner_Helmet_139: 9133926197017535231
+      Miner_Helmet_14: -1493168994519334080
+      Miner_Helmet_140: -1294296661046255386
+      Miner_Helmet_141: 6603655473775553954
+      Miner_Helmet_142: 4960368141305520447
+      Miner_Helmet_143: -7669454869146954242
+      Miner_Helmet_144: -5557411724191751396
+      Miner_Helmet_145: -5538842817231504305
+      Miner_Helmet_146: -3617038605601361948
+      Miner_Helmet_147: 5997336743594165452
+      Miner_Helmet_148: 3719736349161424388
+      Miner_Helmet_149: 2310447303287264187
+      Miner_Helmet_15: 7076221468940357367
+      Miner_Helmet_150: -6045050027443314807
+      Miner_Helmet_151: 8717868098085687465
+      Miner_Helmet_152: 713194534724800324
+      Miner_Helmet_153: 6100110996549694349
+      Miner_Helmet_154: 7190668815027031790
+      Miner_Helmet_155: 3806024197700363324
+      Miner_Helmet_156: 4148959059838717398
+      Miner_Helmet_157: 77851018185621107
+      Miner_Helmet_158: 8657078353161850052
+      Miner_Helmet_159: 4306193275605769731
+      Miner_Helmet_16: -7321478568961829268
+      Miner_Helmet_160: 7459357686603234161
+      Miner_Helmet_161: 6426552219132037207
+      Miner_Helmet_162: 3314160754962465764
+      Miner_Helmet_163: 591700982386624489
+      Miner_Helmet_164: 8188929250240766384
+      Miner_Helmet_165: -8948044565738737809
+      Miner_Helmet_166: -3655110956790258196
+      Miner_Helmet_167: 6594871070105867471
+      Miner_Helmet_168: -7024967464223151214
+      Miner_Helmet_169: 8410175652339358098
+      Miner_Helmet_17: -4708920569930396360
+      Miner_Helmet_170: -6711873540677522886
+      Miner_Helmet_171: -7508885918087645527
+      Miner_Helmet_172: 1429050258676258445
+      Miner_Helmet_173: -6860254638840529296
+      Miner_Helmet_174: -6373205470139089122
+      Miner_Helmet_175: 7526292857486089351
+      Miner_Helmet_176: 6618770346287407146
+      Miner_Helmet_177: -8255519742468672295
+      Miner_Helmet_178: 6533546420106366565
+      Miner_Helmet_179: -2160075568297290156
+      Miner_Helmet_18: 7890614264769859617
+      Miner_Helmet_180: -1032595355045174535
+      Miner_Helmet_181: -3939060545899794100
+      Miner_Helmet_182: 4844303833349656858
+      Miner_Helmet_19: 6280783283871551976
+      Miner_Helmet_2: 6453352973498139121
+      Miner_Helmet_20: 7956508702774134173
+      Miner_Helmet_21: 270408175591805301
+      Miner_Helmet_22: 3403535856711238189
+      Miner_Helmet_23: 7971439245626638698
+      Miner_Helmet_24: 4381987591457971178
+      Miner_Helmet_25: -3533203438951045002
+      Miner_Helmet_26: -8394341573381762548
+      Miner_Helmet_27: 3021629164613468788
+      Miner_Helmet_28: 8661390191292390855
+      Miner_Helmet_29: 1695978846686863776
+      Miner_Helmet_3: 5883066342601125436
+      Miner_Helmet_30: -2060674672579303283
+      Miner_Helmet_31: 6771816145340342548
+      Miner_Helmet_32: 6660793012297690573
+      Miner_Helmet_33: 4228957854315630969
+      Miner_Helmet_34: 3384305638389307657
+      Miner_Helmet_35: 4042692842645267151
+      Miner_Helmet_36: 5317516329098677380
+      Miner_Helmet_37: 3009147025756908006
+      Miner_Helmet_38: 5077310697210306910
+      Miner_Helmet_39: 1483571640013063819
+      Miner_Helmet_4: 2338823625855397098
+      Miner_Helmet_40: 7749556195466001920
+      Miner_Helmet_41: -6327624584164530976
+      Miner_Helmet_42: 2012078794795723866
+      Miner_Helmet_43: 3897803252913553308
+      Miner_Helmet_44: 7366435240621127181
+      Miner_Helmet_45: 7465755478682805377
+      Miner_Helmet_46: 8288250180030031114
+      Miner_Helmet_47: -5170673197610076264
+      Miner_Helmet_48: 2923849204758161387
+      Miner_Helmet_49: 8287963644841038146
+      Miner_Helmet_5: -3113966990632595260
+      Miner_Helmet_50: -1191447122229485453
+      Miner_Helmet_51: 3416412868558661484
+      Miner_Helmet_52: -8156244187814759646
+      Miner_Helmet_53: -8528514080133367634
+      Miner_Helmet_54: -3323253641592445017
+      Miner_Helmet_55: 8580220084576195973
+      Miner_Helmet_56: 8126693100319023418
+      Miner_Helmet_57: 496596072722331234
+      Miner_Helmet_58: -7907530274663851266
+      Miner_Helmet_59: -7679779892714008564
+      Miner_Helmet_6: 9039441821211772398
+      Miner_Helmet_60: -1799001813041177814
+      Miner_Helmet_61: 476479736488976787
+      Miner_Helmet_62: -8969751678868602035
+      Miner_Helmet_63: -4567324420189223050
+      Miner_Helmet_64: -6237587365769182320
+      Miner_Helmet_65: 3968547129561886898
+      Miner_Helmet_66: 6674099036065818800
+      Miner_Helmet_67: -81754408488511075
+      Miner_Helmet_68: -247202712899638418
+      Miner_Helmet_69: 5423033172875587445
+      Miner_Helmet_7: -2155061467633007855
+      Miner_Helmet_70: 2999674948697567906
+      Miner_Helmet_71: 6946106398795678055
+      Miner_Helmet_72: -8981395823813309986
+      Miner_Helmet_73: 5336171431518612450
+      Miner_Helmet_74: -4401128361898484763
+      Miner_Helmet_75: -7236015031493204203
+      Miner_Helmet_76: -5664601223286075524
+      Miner_Helmet_77: 1157432246210604247
+      Miner_Helmet_78: 5048194314934056308
+      Miner_Helmet_79: 1621738223658847010
+      Miner_Helmet_8: 5000378907739252563
+      Miner_Helmet_80: 1923753948544036728
+      Miner_Helmet_81: 6352164721521798912
+      Miner_Helmet_82: -6204003555735302199
+      Miner_Helmet_83: -8344695717471365952
+      Miner_Helmet_84: -6038152902533524416
+      Miner_Helmet_85: 1062597633268701766
+      Miner_Helmet_86: -7219697140926586018
+      Miner_Helmet_87: 5817092666457192329
+      Miner_Helmet_88: 1424692036192762705
+      Miner_Helmet_89: 6629727720214989022
+      Miner_Helmet_9: -1659948504402279110
+      Miner_Helmet_90: -1098217745554822968
+      Miner_Helmet_91: 6606306002376840317
+      Miner_Helmet_92: -6219603694392003600
+      Miner_Helmet_93: 5917611983264820697
+      Miner_Helmet_94: 2509445827411386697
+      Miner_Helmet_95: -72846021434037634
+      Miner_Helmet_96: 401836233509197846
+      Miner_Helmet_97: -7883756520993689187
+      Miner_Helmet_98: 1148269741978502078
+      Miner_Helmet_99: 3094721517419752816
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

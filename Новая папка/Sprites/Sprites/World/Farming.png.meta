@@ -1,0 +1,956 @@
+fileFormatVersion: 2
+guid: b1d132127e2da8747bab4a1fa7e27930
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4154563033897926348
+    second: Farming_0
+  - first:
+      213: -8915203186217050374
+    second: Farming_1
+  - first:
+      213: -8967822987081017981
+    second: Farming_2
+  - first:
+      213: 4233002220262437565
+    second: Farming_3
+  - first:
+      213: -7714044542340733458
+    second: Farming_4
+  - first:
+      213: 129351509768697828
+    second: Farming_5
+  - first:
+      213: 9212799150538049558
+    second: Farming_6
+  - first:
+      213: -213132387588103697
+    second: Farming_7
+  - first:
+      213: -2045870031481154596
+    second: Farming_8
+  - first:
+      213: -3585399686250671491
+    second: Farming_9
+  - first:
+      213: 1012823601622115157
+    second: Farming_10
+  - first:
+      213: -8584474841161329058
+    second: Farming_11
+  - first:
+      213: -7272089452446363996
+    second: Farming_12
+  - first:
+      213: 7364286572668262852
+    second: Farming_13
+  - first:
+      213: -6636432999812816903
+    second: Farming_14
+  - first:
+      213: -8204166894857441249
+    second: Farming_15
+  - first:
+      213: -7660991490940463407
+    second: Farming_16
+  - first:
+      213: -1998012778828253872
+    second: Farming_17
+  - first:
+      213: -6492628309512018299
+    second: Farming_18
+  - first:
+      213: 1487254012665463768
+    second: Farming_19
+  - first:
+      213: -1134967337764448125
+    second: Farming_20
+  - first:
+      213: -4705836433662165422
+    second: Farming_21
+  - first:
+      213: 5891231418407165566
+    second: Farming_22
+  - first:
+      213: -6377397262878111940
+    second: Farming_23
+  - first:
+      213: 7272455635787550695
+    second: Farming_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.2857143}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: crop_bitterleaf_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 118
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc007ec549691c1409afc28a943924c0
+      internalID: 1296523388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_bitterleaf_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 118
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5098147bdcbebf84e94ea6cdf52dad8d
+      internalID: -474719675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_bitterleaf_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 118
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9938e32edda8614d9d502972a9cb648
+      internalID: 605801414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_bitterleaf_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 118
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3683d9f2440212441aac643fac02b179
+      internalID: -1346314044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_bitterleaf_0_back
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 126
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4269745c97749be4994ab430fb8909e6
+      internalID: 1297904687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_bitterleaf_1_back
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 126
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bb60cab97b8bf6478c4b171577de45e
+      internalID: 1594109864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_bitterleaf_2_back
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 126
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d75341722e1e2a43b903c579f834512
+      internalID: 1048198467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_bitterleaf_3_back
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f84bdce101ceaae45906e48873810ad5
+      internalID: -7408883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 88
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d414db0d940fe488087f95e6909b63
+      internalID: 771354933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 88
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfed80837b9192e4987e5a0f296c2d69
+      internalID: -886983935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 88
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806ce3162c793f64bada0532f3bf56dd
+      internalID: -1584136758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 88
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d4ac986e1595124ea726c8cc8cb3199
+      internalID: -1156012219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_0_back
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 96
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c4aa622a75e9d489e80b619387234d
+      internalID: 791176208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_1_back
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 96
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efa0f9f90bbb45745a41665110fb1268
+      internalID: -1523364546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_2_back
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed7b97676d2ebf54da9e9046dc52a2ff
+      internalID: -1950274412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_carrot_3_back
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 66
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b3d3fb9d05dcf47916d7fb7b04b9df
+      internalID: 652961561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_pumpkin_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 58
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e22cf30710560a498743d15912952de
+      internalID: -398421732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_pumpkin_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 58
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1229a633823b174d9312d2357406d8f
+      internalID: -474597988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_pumpkin_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 58
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f7617c3c43dd1f44abe7f7451b67b8a
+      internalID: -1968306932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_pumpkin_3
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 58
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166e59454a689a64db4ed1c749994a5a
+      internalID: -599563012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_pumpkin_2_back
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 66
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f717829bb28a1643854138b7c7964ac
+      internalID: 1025659014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_pumpkin_3_back
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 36
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9c17a32aaf47364fbb2e55e9b5b59dd
+      internalID: -1574084181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 28
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f517450a3dede2a40a13ce6c5c0215f1
+      internalID: 837794405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 28
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b581e7a2eb593644b8c44b47654dbf46
+      internalID: -2016153672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 28
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715b47914ba3fd9479f1a0b83245c9b2
+      internalID: 2064156055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 28
+        width: 16
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ceb19edcf9a0bb498fb40df82d45f70
+      internalID: -596457908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_0_back
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 36
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94df2a0cc60a1514c81de4620f7e72e1
+      internalID: 932678277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_1_back
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 36
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 492cd1f4e1c393745988cfbc59971a7a
+      internalID: 2140905102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_2_back
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e85b1f57c29f0439625f5b986a6d97
+      internalID: 1258230269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: crop_wheat_3_back
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 6
+        width: 16
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001777f3190b83b45b7abd1b01c1f555
+      internalID: 532867928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scarecrow
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 0
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07692308}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28602fbddd83b2a4dac5c41abd1ad676
+      internalID: 1521017573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tilled_soil
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 10
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94a8f1b569244542a69e3b3828e6a45
+      internalID: 326719236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0e5f7b8de35e2ef41b2641f9e9339104
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 3d846e2b71882834bb3b6a70d863d4bd, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      crop_bitterleaf_0: 1296523388
+      crop_bitterleaf_0_back: 1297904687
+      crop_bitterleaf_1: -474719675
+      crop_bitterleaf_1_back: 1594109864
+      crop_bitterleaf_2: 605801414
+      crop_bitterleaf_2_back: 1048198467
+      crop_bitterleaf_3: -1346314044
+      crop_bitterleaf_3_back: -7408883
+      crop_carrot_0: 771354933
+      crop_carrot_0_back: 791176208
+      crop_carrot_1: -886983935
+      crop_carrot_1_back: -1523364546
+      crop_carrot_2: -1584136758
+      crop_carrot_2_back: -1950274412
+      crop_carrot_3: -1156012219
+      crop_carrot_3_back: 652961561
+      crop_pumpkin_0: -398421732
+      crop_pumpkin_1: -474597988
+      crop_pumpkin_2: -1968306932
+      crop_pumpkin_2_back: 1025659014
+      crop_pumpkin_3: -599563012
+      crop_pumpkin_3_back: -1574084181
+      crop_wheat_0: 837794405
+      crop_wheat_0_back: 932678277
+      crop_wheat_1: -2016153672
+      crop_wheat_1_back: 2140905102
+      crop_wheat_2: 2064156055
+      crop_wheat_2_back: 1258230269
+      crop_wheat_3: -596457908
+      crop_wheat_3_back: 532867928
+      scarecrow: 1521017573
+      tilled_soil: 326719236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;crop_bitterleaf_0|Assets/Sprites/Farming/crop_bitterleaf_0.png;crop_bitterleaf_1|Assets/Sprites/Farming/crop_bitterleaf_1.png;crop_bitterleaf_2|Assets/Sprites/Farming/crop_bitterleaf_2.png;crop_bitterleaf_3|Assets/Sprites/Farming/crop_bitterleaf_3.png;crop_bitterleaf_0_back|Assets/Sprites/Farming/crop_bitterleaf_0_back.png;crop_bitterleaf_1_back|Assets/Sprites/Farming/crop_bitterleaf_1_back.png;crop_bitterleaf_2_back|Assets/Sprites/Farming/crop_bitterleaf_2_back.png;crop_bitterleaf_3_back|Assets/Sprites/Farming/crop_bitterleaf_3_back.png;crop_carrot_0|Assets/Sprites/Farming/crop_carrot_0.png;crop_carrot_1|Assets/Sprites/Farming/crop_carrot_1.png;crop_carrot_2|Assets/Sprites/Farming/crop_carrot_2.png;crop_carrot_3|Assets/Sprites/Farming/crop_carrot_3.png;crop_carrot_0_back|Assets/Sprites/Farming/crop_carrot_0_back.png;crop_carrot_1_back|Assets/Sprites/Farming/crop_carrot_1_back.png;crop_carrot_2_back|Assets/Sprites/Farming/crop_carrot_2_back.png;crop_carrot_3_back|Assets/Sprites/Farming/crop_carrot_3_back.png;crop_pumpkin_0|Assets/Sprites/Farming/crop_pumpkin_0.png;crop_pumpkin_1|Assets/Sprites/Farming/crop_pumpkin_1.png;crop_pumpkin_2|Assets/Sprites/Farming/crop_pumpkin_2.png;crop_pumpkin_3|Assets/Sprites/Farming/crop_pumpkin_3.png;crop_pumpkin_2_back|Assets/Sprites/Farming/crop_pumpkin_2_back.png;crop_pumpkin_3_back|Assets/Sprites/Farming/crop_pumpkin_3_back.png;crop_wheat_0|Assets/Sprites/Farming/crop_wheat_0.png;crop_wheat_1|Assets/Sprites/Farming/crop_wheat_1.png;crop_wheat_2|Assets/Sprites/Farming/crop_wheat_2.png;crop_wheat_3|Assets/Sprites/Farming/crop_wheat_3.png;crop_wheat_0_back|Assets/Sprites/Farming/crop_wheat_0_back.png;crop_wheat_1_back|Assets/Sprites/Farming/crop_wheat_1_back.png;crop_wheat_2_back|Assets/Sprites/Farming/crop_wheat_2_back.png;crop_wheat_3_back|Assets/Sprites/Farming/crop_wheat_3_back.png;scarecrow|Assets/Sprites/Farming/scarecrow.png;tilled_soil|Assets/Sprites/Farming/tilled_soil.png
+  assetBundleName: 
+  assetBundleVariant: 

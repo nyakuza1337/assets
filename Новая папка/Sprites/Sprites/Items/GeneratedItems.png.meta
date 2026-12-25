@@ -1,0 +1,3326 @@
+fileFormatVersion: 2
+guid: 23f419ea3e903984a9583c7426b24eb0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7126545919115816315
+    second: GeneratedItems_0
+  - first:
+      213: 7943693322003772037
+    second: GeneratedItems_1
+  - first:
+      213: -4586487076742402262
+    second: GeneratedItems_2
+  - first:
+      213: -2363507417543687554
+    second: GeneratedItems_3
+  - first:
+      213: 7581583392458782863
+    second: GeneratedItems_4
+  - first:
+      213: 3918621445317411210
+    second: GeneratedItems_5
+  - first:
+      213: 1545745948706996858
+    second: GeneratedItems_6
+  - first:
+      213: 1691104087407157012
+    second: GeneratedItems_7
+  - first:
+      213: -3285511756479519926
+    second: GeneratedItems_8
+  - first:
+      213: 7435582788970530713
+    second: GeneratedItems_9
+  - first:
+      213: 2348281342163318894
+    second: GeneratedItems_10
+  - first:
+      213: 2664701735590204722
+    second: GeneratedItems_11
+  - first:
+      213: -8062437794128563877
+    second: GeneratedItems_12
+  - first:
+      213: -6720284527065270437
+    second: GeneratedItems_13
+  - first:
+      213: -8344103868780710718
+    second: GeneratedItems_14
+  - first:
+      213: -1789844437449118197
+    second: GeneratedItems_15
+  - first:
+      213: 5537938677479585723
+    second: GeneratedItems_16
+  - first:
+      213: 2289582416073880145
+    second: GeneratedItems_17
+  - first:
+      213: 3665238328156911888
+    second: GeneratedItems_18
+  - first:
+      213: 434466948740647835
+    second: GeneratedItems_19
+  - first:
+      213: 8703401646946878779
+    second: GeneratedItems_20
+  - first:
+      213: -4008192387901192050
+    second: GeneratedItems_21
+  - first:
+      213: -5793912437047730265
+    second: GeneratedItems_22
+  - first:
+      213: -4181289548697010607
+    second: GeneratedItems_23
+  - first:
+      213: -2001827203786287299
+    second: GeneratedItems_24
+  - first:
+      213: 5053303882080951309
+    second: GeneratedItems_25
+  - first:
+      213: 1164782902973749684
+    second: GeneratedItems_26
+  - first:
+      213: 2273904678197765746
+    second: GeneratedItems_27
+  - first:
+      213: 1069494037859754078
+    second: GeneratedItems_28
+  - first:
+      213: 6897459345770106966
+    second: GeneratedItems_29
+  - first:
+      213: 7033252987008588287
+    second: GeneratedItems_30
+  - first:
+      213: 6772942381054432995
+    second: GeneratedItems_31
+  - first:
+      213: 5031486579500182843
+    second: GeneratedItems_32
+  - first:
+      213: -6400983824559578480
+    second: GeneratedItems_33
+  - first:
+      213: -38684638383268632
+    second: GeneratedItems_34
+  - first:
+      213: 141910689092048689
+    second: GeneratedItems_35
+  - first:
+      213: -3452199771389062474
+    second: GeneratedItems_36
+  - first:
+      213: -6826595648168589828
+    second: GeneratedItems_37
+  - first:
+      213: -9113364890492570458
+    second: GeneratedItems_38
+  - first:
+      213: 6066047339698226076
+    second: GeneratedItems_39
+  - first:
+      213: -346856654391568302
+    second: GeneratedItems_40
+  - first:
+      213: -3170490240243564876
+    second: GeneratedItems_41
+  - first:
+      213: -7178800976509250602
+    second: GeneratedItems_42
+  - first:
+      213: -8703177620674543323
+    second: GeneratedItems_43
+  - first:
+      213: 9097127635714751864
+    second: GeneratedItems_44
+  - first:
+      213: 8233968926040067063
+    second: GeneratedItems_45
+  - first:
+      213: 391946906134504095
+    second: GeneratedItems_46
+  - first:
+      213: 2770369747622365841
+    second: GeneratedItems_47
+  - first:
+      213: -4905126883260885189
+    second: GeneratedItems_48
+  - first:
+      213: -9063093684487142499
+    second: GeneratedItems_49
+  - first:
+      213: 3406327751209266668
+    second: GeneratedItems_50
+  - first:
+      213: 2986385446732973744
+    second: GeneratedItems_51
+  - first:
+      213: 8296411626830786660
+    second: GeneratedItems_52
+  - first:
+      213: -1861981430737145970
+    second: GeneratedItems_53
+  - first:
+      213: -691437753784640924
+    second: GeneratedItems_54
+  - first:
+      213: 8320928624033514032
+    second: GeneratedItems_55
+  - first:
+      213: -5986315359913354490
+    second: GeneratedItems_56
+  - first:
+      213: 1707970729852122416
+    second: GeneratedItems_57
+  - first:
+      213: -5361609850803169461
+    second: GeneratedItems_58
+  - first:
+      213: -5550382573103647479
+    second: GeneratedItems_59
+  - first:
+      213: 4157988071962166917
+    second: GeneratedItems_60
+  - first:
+      213: 7603111126696372629
+    second: GeneratedItems_61
+  - first:
+      213: -2951341681848694651
+    second: GeneratedItems_62
+  - first:
+      213: -6638444351336184465
+    second: GeneratedItems_63
+  - first:
+      213: -5063498906023006340
+    second: GeneratedItems_64
+  - first:
+      213: 1291951851301502707
+    second: GeneratedItems_65
+  - first:
+      213: 1306696656899781183
+    second: GeneratedItems_66
+  - first:
+      213: 1912158407565658466
+    second: GeneratedItems_67
+  - first:
+      213: -4299336591724931250
+    second: GeneratedItems_68
+  - first:
+      213: 8454626171761987926
+    second: GeneratedItems_69
+  - first:
+      213: 5127516188089270362
+    second: GeneratedItems_70
+  - first:
+      213: 5077233115343384584
+    second: GeneratedItems_71
+  - first:
+      213: 7364700527630928134
+    second: GeneratedItems_72
+  - first:
+      213: 3500043087718636821
+    second: GeneratedItems_73
+  - first:
+      213: 2411613610589174388
+    second: GeneratedItems_74
+  - first:
+      213: 2969068041253080759
+    second: GeneratedItems_75
+  - first:
+      213: 4656749976819387777
+    second: GeneratedItems_76
+  - first:
+      213: -2709403223673388759
+    second: GeneratedItems_77
+  - first:
+      213: -4447461919423198737
+    second: GeneratedItems_78
+  - first:
+      213: -3263145148905657450
+    second: GeneratedItems_79
+  - first:
+      213: -1722680276194557634
+    second: GeneratedItems_80
+  - first:
+      213: 6120734537165825133
+    second: GeneratedItems_81
+  - first:
+      213: 2687958469013557984
+    second: GeneratedItems_82
+  - first:
+      213: -7229269368393424959
+    second: GeneratedItems_83
+  - first:
+      213: 5336439151046852357
+    second: GeneratedItems_84
+  - first:
+      213: 1639371288862902167
+    second: GeneratedItems_85
+  - first:
+      213: -4512548947981172115
+    second: GeneratedItems_86
+  - first:
+      213: 1497914351902146664
+    second: GeneratedItems_87
+  - first:
+      213: 1568716403119137537
+    second: GeneratedItems_88
+  - first:
+      213: 3660893561195495655
+    second: GeneratedItems_89
+  - first:
+      213: 3445601698268588768
+    second: GeneratedItems_90
+  - first:
+      213: 9172428269959809687
+    second: GeneratedItems_91
+  - first:
+      213: -7916344681236752403
+    second: GeneratedItems_92
+  - first:
+      213: -4685658303948837846
+    second: GeneratedItems_93
+  - first:
+      213: 8585512565764862625
+    second: GeneratedItems_94
+  - first:
+      213: 5516518285454556082
+    second: GeneratedItems_95
+  - first:
+      213: 2338844499736203202
+    second: GeneratedItems_96
+  - first:
+      213: 7269817117783377446
+    second: GeneratedItems_97
+  - first:
+      213: -4252587187400729250
+    second: GeneratedItems_98
+  - first:
+      213: -4067666796966021698
+    second: GeneratedItems_99
+  - first:
+      213: 6499444495233066826
+    second: GeneratedItems_100
+  - first:
+      213: 4861933590146626664
+    second: GeneratedItems_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShieldWorn_Face
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 365
+        width: 12
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5416667, y: 0.45833334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996eb252554d2e8408bcc9d5a369d5e5
+      internalID: -456320470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldWorn_Side
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 363
+        width: 9
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4642857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8e85302b4752b544af48196550e5f27
+      internalID: 1348147158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeachSandItem
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9989320e6a14d3458287036121f105c
+      internalID: 212764104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFloorItem
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 847642c43fb87d74ebcba5c11f6bbac3
+      internalID: 1166307676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFloorItem
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b78ff35a56effe946af485f7edaee009
+      internalID: 834323194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OakFloorItem
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be2622c2768a1a64aa7ccbabf5716805
+      internalID: -1491387771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RockItem
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52e0ca874bd24984dbe90235209066fd
+      internalID: 1308808958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowItem
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56dbb619c25945548a36f4b7cfcfa49c
+      internalID: -453690767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFloorItem
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 328
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d88b734855c1b40bd596e5c97a0c19
+      internalID: 1701877648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrowStuck
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 311
+        width: 15
+        height: 15
+      alignment: 9
+      pivot: {x: 0.51414, y: 0.51414}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82ebb8d7850b77941b90fd105f0ccae2
+      internalID: -286036392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneArrow
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 311
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cf1ebe9214c8554dbbf0074823c2e77
+      internalID: 1251977525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneBow
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 310
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102f64635b969224bb8b9815831a2b73
+      internalID: 657424575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneBowDraw_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 310
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8127d87c5fd2e7d4f99739f87ce20c99
+      internalID: -396533191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneBowDraw_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 310
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 118144df24c98b54787619e0afeba93b
+      internalID: 622824574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneBowDraw_2
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 310
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7248bbaa8a551046b921ebc6d982091
+      internalID: -1866127730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneBowDraw_3
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 310
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0464d72faf7a95d449358abfbc754ab5
+      internalID: 1769831013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneBowDraw_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 310
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a8f06e9e151f4247965d93bf7bacffd
+      internalID: 526399615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BowDraw_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d0a9713945ee284d85d72a2ecd867b6
+      internalID: 1261007315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BowDraw_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 292
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07d32fdb3f906d34a8b00b6433032fa2
+      internalID: -521886150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BowDraw_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 292
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b7aba512690174fa7102590f50531c
+      internalID: -1539698395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BowDraw_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 292
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6668badb1b65e14e8b5d7a12fa060d3
+      internalID: 2004309129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BowDraw_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 292
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf615d566f801b4f91219d4cf4158d8
+      internalID: -1044580083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevAxe
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 276
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a55af243a2580334b996b03702804f69
+      internalID: -2043083449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevPickaxe
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 276
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdc8e3555d0a8bc44959538e613e216e
+      internalID: 1720350571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevShovel
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 275
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54583b584613584da05be230f8031fc
+      internalID: -619352928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DevSword
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 275
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93858287769bab44090e79b63a71394b
+      internalID: 1973270945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BitterTonic
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6ca7d521820644188c05ee1c02a699
+      internalID: -1569670220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bitterleaf
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e98a9e0d793a3e4486559fc5461468e
+      internalID: -1669655786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BitterleafSeeds
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1af6f6c1a5d584cb1f1c4b7adca1b4
+      internalID: -313333775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bread
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b29cb510f664474ca7ab7081d170b5b
+      internalID: -626990075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carrot
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da7219705f589147b853d9c3dab34f1
+      internalID: 602178136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CarrotSeeds
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07988caa6df9f3d449780255b3301eaf
+      internalID: -1275096247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GardenBed
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a2781eae70d7ec42abef0aba782751b
+      internalID: 1769042823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeartyStew
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7737376de0c9e624eadb8e30e90ae8fd
+      internalID: -385537475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pumpkin
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ff0ff716536efa4b9cb9b687b6a4690
+      internalID: 1732820412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinPie
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 256
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b3ba188fab37b4f8b0ebce71e6507f
+      internalID: -396695431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PumpkinSeeds
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbd0815f8d421a94d95b78031465cb76
+      internalID: 1752164619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Scarecrow
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 257
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d49db4ae642ebb41979ab6d9d8cf356
+      internalID: 401383261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WheatSeeds
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 238
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a04b73f57ad2ca48b5ed41d3ed9b228
+      internalID: -651381605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Anglerfish
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390dd0a5d62f88b458005ada925a3bf3
+      internalID: 1696161986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnglersFeast
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d891784b189edd24aa08c4d761f25d78
+      internalID: -1603819476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AnglersWhetstone
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8bc65a8ce3d4a47aee55cab73b4d98
+      internalID: 2096822441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carp
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fc29ef45ce597479e683290551cf84
+      internalID: -1777358971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Catfish
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03dd7d6645e99604fa4e45bce1eaf09d
+      internalID: -1450267487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cavefish
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf953784bd968ea45af333a2c8ca0699
+      internalID: 477600369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CookedFish
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aecf921989f163e4b8433d6bf15903e8
+      internalID: 2140920314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FishSteak
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bfbed557df04a14e956aea9e7db3adb
+      internalID: -1981063093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FishingRodCast
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3409e959105b0224cb79272a94ee6ed7
+      internalID: 647143075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoldenCarp
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0655ba63cd9bb74080f7c8d5daf0622
+      internalID: -445313432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mackerel
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e01ddcd2f9e7be449ab165703b320c48
+      internalID: 694845119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oarfish
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79335ed8cabc77d4dbaa59977d6f3a7e
+      internalID: -474300551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Perch
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca6a1e804b99fbc4ab54b3a0c3a6ec81
+      internalID: 952220566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pike
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ac071c614cf174f89d86d28eb72828
+      internalID: -1460074956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pufferfish
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4dc4e09dbcac24181da399edadae01
+      internalID: -1883666372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salmon
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35cf921f08af434494bf021f60a687b
+      internalID: -841135226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sardine
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f66e321e71726694e9aca19a553f092a
+      internalID: -1284074585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SeaBass
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b78ec54574b54341857719f5551a07b
+      internalID: -491973270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Squid
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a20caab96f2fc488a5c032b6c02a26
+      internalID: -1877440353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swordfish
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 578349c62597ee44b9cf85908fc6d779
+      internalID: 84668372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trout
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a7b61f439aa84148b5c59c44adb6282
+      internalID: -1366517011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tuna
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00305b8a3f7644c4daf72edba7bc379d
+      internalID: -880602296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IronBoots
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66d41998cae3e6d4f88e8eaf71d02b69
+      internalID: -1659821178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IronChestplate
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 184
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0bf25b5efe30f44da694c2ee9027bc2
+      internalID: -948641163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IronHelmet
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 184
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b104d51c208fc4aa07142372bac9c8
+      internalID: -309366563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IronPants
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 184
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd4943744b34886449e54eddd5b115a2
+      internalID: -1253958844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MineSupport
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 134
+        width: 18
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a6d3bdb69322e84399228ab3fefe571
+      internalID: 740404513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OldNote
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 148
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc389a1405bb225439d9d7151a74ca27
+      internalID: 1395545761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SeaChart
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 148
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f63bbc81a0e32041929ec70574fa389
+      internalID: -885310417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterBucket
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 149
+        width: 16
+        height: 15
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a8f0afdcec498f44bb9df98281d5e32
+      internalID: -2025248005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MineKey
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff4b5664306c8974ebfeca77ec49d784
+      internalID: -259487112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerHelmet
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 116
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee87673fb2858ae4e80bf3ca2d699d7a
+      internalID: 647586937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Driftwood
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 418269d73e06b2542a858b5cf1501091
+      internalID: -1255508134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flint
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 98
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a92330808b83249b67b3a1088a102f
+      internalID: 486766508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pebble
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 98
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e27e3a1a6e3d84cad00b86cb95a467
+      internalID: 25810709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PickAdze
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 98
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab37b4ff6c0c6ee4ea60726164e71e11
+      internalID: -395570108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlantFiber
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 98
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49ce4be2b6a4d984c8d37a9037d3f2f0
+      internalID: -1577383536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneChopper
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 98
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfb0e5bade5f7e64a9443f675f0f17ad
+      internalID: 1947416709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: birch_sapling_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 44
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f640b4efe17962d4fa46fe89a39da00d
+      internalID: -1171249788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: birch_sapling_planted
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 36
+        width: 16
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.145833}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1445fc628fd96241b7d54c190d6a403
+      internalID: -1664328888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cherry_sapling
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 44
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5e5dc33fc025746a8e8a514c6b4ec0
+      internalID: -1463764765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cherry_sapling_planted
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 36
+        width: 16
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.145833}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf146bdadbabe2946a40e4d04e8ca1e1
+      internalID: -2103335192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oak_sapling_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 44
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace9327b6a661f544b3b14c0d2002436
+      internalID: 1123713677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oak_sapling_planted
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 36
+        width: 16
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.145833}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aa7c94d785938e48935cdc85bcf3838
+      internalID: 1774171981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: palm_sapling
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 44
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69a3ee7216565b04691fe6504426fdf0
+      internalID: -1867479963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: palm_sapling_planted
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 36
+        width: 16
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.145833}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780d4e2d6bfa2da4190dfba2eb54a016
+      internalID: 1592923014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spruce_sapling
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 44
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f96487f948133744b64711c00198c83
+      internalID: 185795850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spruce_sapling_planted
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 36
+        width: 16
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0.145833}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f647a507af24b2442a64269bf9a4f2c7
+      internalID: 2042856164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelAxe
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff1a70c182a8564a95e145afb941529
+      internalID: 1483008236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelBoots
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 18
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aebb9ac7f8436d4c91e3cae4d001b1a
+      internalID: -1310061403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelChestplate
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 18
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6f018abfecb10d40b919c6b685643a7
+      internalID: -1766422505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelHelmet
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 18
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb59cbd910b4dd4d91a1607afe05a67
+      internalID: -870745924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelIngot
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 18
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: babce75961b68374aa04ff3449ae51a1
+      internalID: -974893417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelOre
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 18
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc170e223a219d1489e7a33f0afc0e4c
+      internalID: -349482760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelOreNode
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 18
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d946e3713c3237f468af3f0b8fcc7a99
+      internalID: -1291649892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelPants
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 18
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47babdab19e072b4cb56f0cfb6d2036a
+      internalID: -482333566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelPickaxe
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 20
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb64dd14ba3ba349bc2dc2679388120
+      internalID: -2116048608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelShovel
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 19
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c100aa437091c2040bc51f178c591d70
+      internalID: -1343062117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornsteelSword
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 19
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e0a1da9c57b544e8046f21b7050efb
+      internalID: 1540882819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BugNet
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dceef25890e6f04aa0e81fa9f898a5c
+      internalID: -568342469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWormItem
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d49027ff5e36f84f8430e4dbcfc1cc0
+      internalID: -1797224111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Worm
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56cfcf1df5e3ed0448757a53edec4a57
+      internalID: -44218076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoneArrowStuck
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 311
+        width: 15
+        height: 15
+      alignment: 9
+      pivot: {x: 0.51414, y: 0.51414}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 002f230c286e80445acd3d7148461964
+      internalID: 978321975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrowFeather
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 345
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce8ea77c4bbf7454aa8decdf4b8b9f8b
+      internalID: 197534894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lodestone
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 345
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c324adb9d5a46546814688700e1a6cf
+      internalID: 489134054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyLure
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 345
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7089c3fd836d00b478e381efea3cdf07
+      internalID: 2136906542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MarenCompass
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 345
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ede707ecd562a543ba94094fdb8565e
+      internalID: -934363421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quiver
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 345
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ddd0bf3cc2f0904f8810008672524e0
+      internalID: 115234568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornBracelet
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 345
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f5c1f9bd6c85047b875bdf0b1b6169
+      internalID: -1767808857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThornwoodHeartwood
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 345
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d85284b23aad6d741bfb595ee6f54678
+      internalID: 1981639033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FruitPie
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f00a4b74d8c3ce44b04ff0710433176
+      internalID: 1084847478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HerbalBrew
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82501495b35ed3a45bcafa1e44b7fcab
+      internalID: 1483759486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MushroomLantern
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c41e7653044fe8149a5503f07e7f80d2
+      internalID: -317355290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoastedMushrooms
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 80
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4542c9e9f3651a40825d35e638d59c7
+      internalID: -1512053082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AncientTusk
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8dd955554fc1c045a72a5f939efb79f
+      internalID: 207778483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostBerry
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ac521186f4285b43b7cdf03821007bd
+      internalID: -565292272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostfin
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba0594a17c416ee41980f25b6f5546d0
+      internalID: -1332865037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FurCloak
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecf994a11830af41bb2319057740e12
+      internalID: -1912835119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glass
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5510d36590659d148b53f9c022adef2a
+      internalID: -2111872414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlassLantern
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c619488900a174bb1a074d6c8e6a58
+      internalID: 1975430961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceChar
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3539937eed3164587e1340f9d63d13
+      internalID: 1605671817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstone
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364451c8836f7554d9b613ecbcca1fd4
+      internalID: -392493795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorpionVenom
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0195ff3ad109c42994fb82e664ebe1
+      internalID: 1276974712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VenomArrow
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e72472fcb28fbc4ea3df7fbb3cd0914
+      internalID: -217927002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WolfPelt
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 166
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41c61c3852ccde9499a63f9757ab54db
+      internalID: -1499315887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShadeWisp
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7f6950f651a9c4c9a96e798059fe6a
+      internalID: -1810679273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 80092815d5ca0fb4db055fe3ca71cfe2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 3c8ec122a9f765f4fbfe982a546223eb, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AncientTusk: 207778483
+      Anglerfish: 1696161986
+      AnglersFeast: -1603819476
+      AnglersWhetstone: 2096822441
+      ArrowStuck: -286036392
+      BeachSandItem: 212764104
+      BirchFloorItem: 1166307676
+      BitterTonic: -1569670220
+      Bitterleaf: -1669655786
+      BitterleafSeeds: -313333775
+      BoneArrow: 1251977525
+      BoneArrowStuck: 978321975
+      BoneBow: 657424575
+      BoneBowDraw_0: -396533191
+      BoneBowDraw_1: 622824574
+      BoneBowDraw_2: -1866127730
+      BoneBowDraw_3: 1769831013
+      BoneBowDraw_4: 526399615
+      BowDraw_0: 1261007315
+      BowDraw_1: -521886150
+      BowDraw_2: -1539698395
+      BowDraw_3: 2004309129
+      BowDraw_4: -1044580083
+      Bread: -626990075
+      BugNet: -568342469
+      Carp: -1777358971
+      Carrot: 602178136
+      CarrotSeeds: -1275096247
+      Catfish: -1450267487
+      Cavefish: 477600369
+      CherryFloorItem: 834323194
+      CookedFish: 2140920314
+      CrowFeather: 197534894
+      DevAxe: -2043083449
+      DevPickaxe: 1720350571
+      DevShovel: -619352928
+      DevSword: 1973270945
+      Driftwood: -1255508134
+      FishSteak: -1981063093
+      FishingRodCast: 647143075
+      Flint: 486766508
+      FrostBerry: -565292272
+      Frostfin: -1332865037
+      FruitPie: 1084847478
+      FurCloak: -1912835119
+      GardenBed: 1769042823
+      Glass: -2111872414
+      GlassLantern: 1975430961
+      GoldenCarp: -445313432
+      HeartyStew: -385537475
+      HerbalBrew: 1483759486
+      IceChar: 1605671817
+      InfectedWormItem: -1797224111
+      IronBoots: -1659821178
+      IronChestplate: -948641163
+      IronHelmet: -309366563
+      IronPants: -1253958844
+      Lodestone: 489134054
+      LuckyLure: 2136906542
+      Mackerel: 694845119
+      MarenCompass: -934363421
+      MineKey: -259487112
+      MineSupport: 740404513
+      MinerHelmet: 647586937
+      MushroomLantern: -317355290
+      OakFloorItem: -1491387771
+      Oarfish: -474300551
+      OldNote: 1395545761
+      Pebble: 25810709
+      Perch: 952220566
+      PickAdze: -395570108
+      Pike: -1460074956
+      PlantFiber: -1577383536
+      Pufferfish: -1883666372
+      Pumpkin: 1732820412
+      PumpkinPie: -396695431
+      PumpkinSeeds: 1752164619
+      Quiver: 115234568
+      RoastedMushrooms: -1512053082
+      RockItem: 1308808958
+      Salmon: -841135226
+      Sandstone: -392493795
+      Sardine: -1284074585
+      Scarecrow: 401383261
+      ScorpionVenom: 1276974712
+      SeaBass: -491973270
+      SeaChart: -885310417
+      ShadeWisp: -1810679273
+      ShieldWorn_Face: -456320470
+      ShieldWorn_Side: 1348147158
+      SnowItem: -453690767
+      SpruceFloorItem: 1701877648
+      Squid: -1877440353
+      StoneChopper: 1947416709
+      Swordfish: 84668372
+      ThornBracelet: -1767808857
+      ThornsteelAxe: 1483008236
+      ThornsteelBoots: -1310061403
+      ThornsteelChestplate: -1766422505
+      ThornsteelHelmet: -870745924
+      ThornsteelIngot: -974893417
+      ThornsteelOre: -349482760
+      ThornsteelOreNode: -1291649892
+      ThornsteelPants: -482333566
+      ThornsteelPickaxe: -2116048608
+      ThornsteelShovel: -1343062117
+      ThornsteelSword: 1540882819
+      ThornwoodHeartwood: 1981639033
+      Trout: -1366517011
+      Tuna: -880602296
+      VenomArrow: -217927002
+      WaterBucket: -2025248005
+      WheatSeeds: -651381605
+      WolfPelt: -1499315887
+      Worm: -44218076
+      birch_sapling_0: -1171249788
+      birch_sapling_planted: -1664328888
+      cherry_sapling: -1463764765
+      cherry_sapling_planted: -2103335192
+      oak_sapling_0: 1123713677
+      oak_sapling_planted: 1774171981
+      palm_sapling: -1867479963
+      palm_sapling_planted: 1592923014
+      spruce_sapling: 185795850
+      spruce_sapling_planted: 2042856164
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;ShieldWorn_Face|Assets/Sprites/Items/ShieldWorn.png|0,0|22,14;ShieldWorn_Side|Assets/Sprites/Items/ShieldWorn.png|13,0|22,14;CrowFeather|Assets/Sprites/Items/Accessories/CrowFeather.png;Lodestone|Assets/Sprites/Items/Accessories/Lodestone.png;LuckyLure|Assets/Sprites/Items/Accessories/LuckyLure.png;MarenCompass|Assets/Sprites/Items/Accessories/MarenCompass.png;Quiver|Assets/Sprites/Items/Accessories/Quiver.png;ThornBracelet|Assets/Sprites/Items/Accessories/ThornBracelet.png;ThornwoodHeartwood|Assets/Sprites/Items/Accessories/ThornwoodHeartwood.png;BeachSandItem|Assets/Sprites/Items/Blocks/BeachSandItem.png;BirchFloorItem|Assets/Sprites/Items/Blocks/BirchFloorItem.png;CherryFloorItem|Assets/Sprites/Items/Blocks/CherryFloorItem.png;OakFloorItem|Assets/Sprites/Items/Blocks/OakFloorItem.png;RockItem|Assets/Sprites/Items/Blocks/RockItem.png;SnowItem|Assets/Sprites/Items/Blocks/SnowItem.png;SpruceFloorItem|Assets/Sprites/Items/Blocks/SpruceFloorItem.png;ArrowStuck|Assets/Sprites/Items/Bow/ArrowStuck.png;BoneArrow|Assets/Sprites/Items/Bow/BoneArrow.png;BoneArrowStuck|Assets/Sprites/Items/Bow/BoneArrowStuck.png;BoneBow|Assets/Sprites/Items/Bow/BoneBow.png;BoneBowDraw_0|Assets/Sprites/Items/Bow/BoneBowDraw.png|0,0|80,16;BoneBowDraw_1|Assets/Sprites/Items/Bow/BoneBowDraw.png|16,0|80,16;BoneBowDraw_2|Assets/Sprites/Items/Bow/BoneBowDraw.png|32,0|80,16;BoneBowDraw_3|Assets/Sprites/Items/Bow/BoneBowDraw.png|48,0|80,16;BoneBowDraw_4|Assets/Sprites/Items/Bow/BoneBowDraw.png|64,0|80,16;BowDraw_0|Assets/Sprites/Items/Bow/BowDraw.png|0,0|80,16;BowDraw_1|Assets/Sprites/Items/Bow/BowDraw.png|16,0|80,16;BowDraw_2|Assets/Sprites/Items/Bow/BowDraw.png|32,0|80,16;BowDraw_3|Assets/Sprites/Items/Bow/BowDraw.png|48,0|80,16;BowDraw_4|Assets/Sprites/Items/Bow/BowDraw.png|64,0|80,16;DevAxe|Assets/Sprites/Items/Dev/DevAxe.png;DevPickaxe|Assets/Sprites/Items/Dev/DevPickaxe.png;DevShovel|Assets/Sprites/Items/Dev/DevShovel.png;DevSword|Assets/Sprites/Items/Dev/DevSword.png;BitterTonic|Assets/Sprites/Items/Farming/BitterTonic.png;Bitterleaf|Assets/Sprites/Items/Farming/Bitterleaf.png;BitterleafSeeds|Assets/Sprites/Items/Farming/BitterleafSeeds.png;Bread|Assets/Sprites/Items/Farming/Bread.png;Carrot|Assets/Sprites/Items/Farming/Carrot.png;CarrotSeeds|Assets/Sprites/Items/Farming/CarrotSeeds.png;GardenBed|Assets/Sprites/Items/Farming/GardenBed.png;HeartyStew|Assets/Sprites/Items/Farming/HeartyStew.png;Pumpkin|Assets/Sprites/Items/Farming/Pumpkin.png;PumpkinPie|Assets/Sprites/Items/Farming/PumpkinPie.png;PumpkinSeeds|Assets/Sprites/Items/Farming/PumpkinSeeds.png;Scarecrow|Assets/Sprites/Items/Farming/Scarecrow.png;WheatSeeds|Assets/Sprites/Items/Farming/WheatSeeds.png;Anglerfish|Assets/Sprites/Items/Fish/Anglerfish.png;AnglersFeast|Assets/Sprites/Items/Fish/AnglersFeast.png;AnglersWhetstone|Assets/Sprites/Items/Fish/AnglersWhetstone.png;Carp|Assets/Sprites/Items/Fish/Carp.png;Catfish|Assets/Sprites/Items/Fish/Catfish.png;Cavefish|Assets/Sprites/Items/Fish/Cavefish.png;CookedFish|Assets/Sprites/Items/Fish/CookedFish.png;FishSteak|Assets/Sprites/Items/Fish/FishSteak.png;FishingRodCast|Assets/Sprites/Items/Fish/FishingRodCast.png;GoldenCarp|Assets/Sprites/Items/Fish/GoldenCarp.png;Mackerel|Assets/Sprites/Items/Fish/Mackerel.png;Oarfish|Assets/Sprites/Items/Fish/Oarfish.png;Perch|Assets/Sprites/Items/Fish/Perch.png;Pike|Assets/Sprites/Items/Fish/Pike.png;Pufferfish|Assets/Sprites/Items/Fish/Pufferfish.png;Salmon|Assets/Sprites/Items/Fish/Salmon.png;Sardine|Assets/Sprites/Items/Fish/Sardine.png;SeaBass|Assets/Sprites/Items/Fish/SeaBass.png;Squid|Assets/Sprites/Items/Fish/Squid.png;Swordfish|Assets/Sprites/Items/Fish/Swordfish.png;Trout|Assets/Sprites/Items/Fish/Trout.png;Tuna|Assets/Sprites/Items/Fish/Tuna.png;IronBoots|Assets/Sprites/Items/IronArmor/IronBoots.png;IronChestplate|Assets/Sprites/Items/IronArmor/IronChestplate.png;IronHelmet|Assets/Sprites/Items/IronArmor/IronHelmet.png;IronPants|Assets/Sprites/Items/IronArmor/IronPants.png;AncientTusk|Assets/Sprites/Items/Islands/AncientTusk.png;FrostBerry|Assets/Sprites/Items/Islands/FrostBerry.png;Frostfin|Assets/Sprites/Items/Islands/Frostfin.png;FurCloak|Assets/Sprites/Items/Islands/FurCloak.png;Glass|Assets/Sprites/Items/Islands/Glass.png;GlassLantern|Assets/Sprites/Items/Islands/GlassLantern.png;IceChar|Assets/Sprites/Items/Islands/IceChar.png;Sandstone|Assets/Sprites/Items/Islands/Sandstone.png;ScorpionVenom|Assets/Sprites/Items/Islands/ScorpionVenom.png;VenomArrow|Assets/Sprites/Items/Islands/VenomArrow.png;WolfPelt|Assets/Sprites/Items/Islands/WolfPelt.png;MineSupport|Assets/Sprites/Items/Landmarks/MineSupport.png;OldNote|Assets/Sprites/Items/Landmarks/OldNote.png;SeaChart|Assets/Sprites/Items/Landmarks/SeaChart.png;WaterBucket|Assets/Sprites/Items/Landmarks/WaterBucket.png;MineKey|Assets/Sprites/Items/Miner/MineKey.png;MinerHelmet|Assets/Sprites/Items/Miner/MinerHelmet.png;Driftwood|Assets/Sprites/Items/Primitive/Driftwood.png;Flint|Assets/Sprites/Items/Primitive/Flint.png;Pebble|Assets/Sprites/Items/Primitive/Pebble.png;PickAdze|Assets/Sprites/Items/Primitive/PickAdze.png;PlantFiber|Assets/Sprites/Items/Primitive/PlantFiber.png;StoneChopper|Assets/Sprites/Items/Primitive/StoneChopper.png;FruitPie|Assets/Sprites/Items/ResourceUses/FruitPie.png;HerbalBrew|Assets/Sprites/Items/ResourceUses/HerbalBrew.png;MushroomLantern|Assets/Sprites/Items/ResourceUses/MushroomLantern.png;RoastedMushrooms|Assets/Sprites/Items/ResourceUses/RoastedMushrooms.png;ShadeWisp|Assets/Sprites/Items/Shade/ShadeWisp.png;birch_sapling_0|Assets/Sprites/Items/Sprouts/birch_sapling.png|0,0|16,16;birch_sapling_planted|Assets/Sprites/Items/Sprouts/birch_sapling_planted.png;cherry_sapling|Assets/Sprites/Items/Sprouts/cherry_sapling.png;cherry_sapling_planted|Assets/Sprites/Items/Sprouts/cherry_sapling_planted.png;oak_sapling_0|Assets/Sprites/Items/Sprouts/oak_sapling.png|0,0|16,16;oak_sapling_planted|Assets/Sprites/Items/Sprouts/oak_sapling_planted.png;palm_sapling|Assets/Sprites/Items/Sprouts/palm_sapling.png;palm_sapling_planted|Assets/Sprites/Items/Sprouts/palm_sapling_planted.png;spruce_sapling|Assets/Sprites/Items/Sprouts/spruce_sapling.png;spruce_sapling_planted|Assets/Sprites/Items/Sprouts/spruce_sapling_planted.png;ThornsteelAxe|Assets/Sprites/Items/Thornsteel/ThornsteelAxe.png;ThornsteelBoots|Assets/Sprites/Items/Thornsteel/ThornsteelBoots.png;ThornsteelChestplate|Assets/Sprites/Items/Thornsteel/ThornsteelChestplate.png;ThornsteelHelmet|Assets/Sprites/Items/Thornsteel/ThornsteelHelmet.png;ThornsteelIngot|Assets/Sprites/Items/Thornsteel/ThornsteelIngot.png;ThornsteelOre|Assets/Sprites/Items/Thornsteel/ThornsteelOre.png;ThornsteelOreNode|Assets/Sprites/Items/Thornsteel/ThornsteelOreNode.png;ThornsteelPants|Assets/Sprites/Items/Thornsteel/ThornsteelPants.png;ThornsteelPickaxe|Assets/Sprites/Items/Thornsteel/ThornsteelPickaxe.png;ThornsteelShovel|Assets/Sprites/Items/Thornsteel/ThornsteelShovel.png;ThornsteelSword|Assets/Sprites/Items/Thornsteel/ThornsteelSword.png;BugNet|Assets/Sprites/Items/Worms/BugNet.png;InfectedWormItem|Assets/Sprites/Items/Worms/InfectedWormItem.png;Worm|Assets/Sprites/Items/Worms/Worm.png
+  assetBundleName: 
+  assetBundleVariant: 

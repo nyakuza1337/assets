@@ -1,0 +1,1200 @@
+fileFormatVersion: 2
+guid: 924d3e9a30b2db6488b3aa8462f41c96
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3515783709187482694
+    second: Shadeling_0
+  - first:
+      213: 8454995059422878681
+    second: Shadeling_1
+  - first:
+      213: 4191686153056679368
+    second: Shadeling_2
+  - first:
+      213: 5461729375365850603
+    second: Shadeling_3
+  - first:
+      213: -5880634927432079295
+    second: Shadeling_4
+  - first:
+      213: 2325487770903761975
+    second: Shadeling_5
+  - first:
+      213: -4884500358982489946
+    second: Shadeling_6
+  - first:
+      213: -7167148428973422738
+    second: Shadeling_7
+  - first:
+      213: -9159522116199037074
+    second: Shadeling_8
+  - first:
+      213: -2113052691167806
+    second: Shadeling_9
+  - first:
+      213: -1228003736277502781
+    second: Shadeling_10
+  - first:
+      213: -662427030918711177
+    second: Shadeling_11
+  - first:
+      213: 8879255170566553007
+    second: Shadeling_12
+  - first:
+      213: 490163691788432962
+    second: Shadeling_13
+  - first:
+      213: -4589151202720320818
+    second: Shadeling_14
+  - first:
+      213: 9148516170411989912
+    second: Shadeling_15
+  - first:
+      213: 7163744913015491108
+    second: Shadeling_16
+  - first:
+      213: -803748396384044658
+    second: Shadeling_17
+  - first:
+      213: 3240912949489067324
+    second: Shadeling_18
+  - first:
+      213: 4037418308996044327
+    second: Shadeling_19
+  - first:
+      213: -689039522181044369
+    second: Shadeling_20
+  - first:
+      213: 463180043183678499
+    second: Shadeling_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shadeling_Anticipation_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11779dc8d421a56448fe443a4333cc11
+      internalID: -810472080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Anticipation_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 156
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 142524da40c6f0d4badf27fe13e8fcd0
+      internalID: -1892252489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Anticipation_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 156
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75e54aa445684244ab03403ab658ea9c
+      internalID: 804447006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 156
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae4a15f4902e7854287c23d06058646f
+      internalID: 2127742863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 156
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa51ff842f341f4ba1f7ada1dc566f1
+      internalID: -1476535118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 156
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20f4db34018de4b4f8c65118f6cf64db
+      internalID: -701037242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 130
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 172394c359170594d9e2384c38ed5efc
+      internalID: -730307566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Death_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 130
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d116ec7a8eef5a439ecea4d00c0eac8
+      internalID: 672053783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Death_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 130
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 754b4884bccb09041b87b5439da28967
+      internalID: 1547652996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Anticipation_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 130
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b02b61a13375e2741911b1d9f95d91ba
+      internalID: 561655526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Anticipation_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 130
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81a5d44878d1293498421a744fe16373
+      internalID: 1017849990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Anticipation_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 130
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa37e4c2b7fa7ee45a3b42d8d689a72e
+      internalID: -199143475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceee647d1bee7f94f86db1ce4b028d51
+      internalID: 1127342618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 104
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cdaf736b9cf86d44addbd86c90ef176
+      internalID: -478159733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 104
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b47a5edd4a039f0458c729e75b33650e
+      internalID: -1856708009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Death_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 104
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0325aaad231395c4b92d8dd402ea2057
+      internalID: 708473453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Death_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 104
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a086a60f1a3ce44b116a31f1e115ec
+      internalID: 10448232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Death_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 104
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026bed1d5c6f85a4aba78cf3162b0f28
+      internalID: 1139358398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 78
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f846d622ee556744ab62fbe2daeb953b
+      internalID: 1955224570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 78
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390c3565ddb941d44acde43a8a304bcc
+      internalID: -952872090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 78
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 118f7a0a9eccbb84caca67acc4cd3133
+      internalID: -945998940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 78
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a7e789f49836e94f9fc983e85189e9f
+      internalID: 1181977709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 78
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dbee43f039ccbb4885d41a35831daab
+      internalID: 976944515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 78
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f98849785c7954eb3c9dda0313da57
+      internalID: -254702571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e22c6acad1bbd489c83e627ed59a21
+      internalID: 1980495420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Run_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 52
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 017899e68089eaa489eaf0e41fe8ce34
+      internalID: 143426833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Run_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 52
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a92e2fe5269893545910538b62c7cf21
+      internalID: 2059605127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 52
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d640feb744fb71f4a827d92f7dbd78fd
+      internalID: 810212560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 52
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a548c8970945f344855eb25a6f34898
+      internalID: -919756216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Eyes_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 52
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da9ebc55b9559714eaf7c30cc9d3fd48
+      internalID: 82745768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 26
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05beaed52f8db0346aead4d0f9aa9d77
+      internalID: 1192844979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 26
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a518191d474dd2a428aaea2eda2050f3
+      internalID: 925705361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 26
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28620a4e7e4d987469ee567941d43be7
+      internalID: -1331845737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 26
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a977d7049124eb246854d245db22a3d9
+      internalID: 922886024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 26
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6f8241e8929d8b449a58104da83b796
+      internalID: 1419214146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 26
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aff9d52285413ba4eb365a5ed53a27dc
+      internalID: 1050110705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Portrait_0
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 26
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dca097479eeffdd4dad518f51255fe10
+      internalID: -904656536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82540cb25e4372b44a9c7f147c8242c9
+      internalID: -1207617522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Run_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c77ddc9df0c71e4d8dcffa2eda40efa
+      internalID: 1489325766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Run_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dfe1d01e2e4a0c46b76be8283070288
+      internalID: 163107560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 0
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff766623015bcb4f949f7f445569b97
+      internalID: 462690743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca448e73f3a91d4e91720d8c5d0eec1
+      internalID: 1287568398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadeling_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 0
+        width: 26
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d175c953092ec4740b7e8159c56a0528
+      internalID: 1303324413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9dcb4bf6638496e4f87e6cbf860ed6c8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: a0dc257dd381ee244a028042b98e2124, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shadeling_Anticipation_0: -810472080
+      Shadeling_Anticipation_1: -1892252489
+      Shadeling_Anticipation_2: 804447006
+      Shadeling_Attack_0: 2127742863
+      Shadeling_Attack_1: -1476535118
+      Shadeling_Attack_2: -701037242
+      Shadeling_Death_0: -730307566
+      Shadeling_Death_1: 672053783
+      Shadeling_Death_2: 1547652996
+      Shadeling_Eyes_Anticipation_0: 561655526
+      Shadeling_Eyes_Anticipation_1: 1017849990
+      Shadeling_Eyes_Anticipation_2: -199143475
+      Shadeling_Eyes_Attack_0: 1127342618
+      Shadeling_Eyes_Attack_1: -478159733
+      Shadeling_Eyes_Attack_2: -1856708009
+      Shadeling_Eyes_Death_0: 708473453
+      Shadeling_Eyes_Death_1: 10448232
+      Shadeling_Eyes_Death_2: 1139358398
+      Shadeling_Eyes_Hurt_0: 1955224570
+      Shadeling_Eyes_Hurt_1: -952872090
+      Shadeling_Eyes_Hurt_2: -945998940
+      Shadeling_Eyes_Idle_0: 1181977709
+      Shadeling_Eyes_Idle_1: 976944515
+      Shadeling_Eyes_Idle_2: -254702571
+      Shadeling_Eyes_Run_0: 1980495420
+      Shadeling_Eyes_Run_1: 143426833
+      Shadeling_Eyes_Run_2: 2059605127
+      Shadeling_Eyes_Walk_0: 810212560
+      Shadeling_Eyes_Walk_1: -919756216
+      Shadeling_Eyes_Walk_2: 82745768
+      Shadeling_Hurt_0: 1192844979
+      Shadeling_Hurt_1: 925705361
+      Shadeling_Hurt_2: -1331845737
+      Shadeling_Idle_0: 922886024
+      Shadeling_Idle_1: 1419214146
+      Shadeling_Idle_2: 1050110705
+      Shadeling_Portrait_0: -904656536
+      Shadeling_Run_0: -1207617522
+      Shadeling_Run_1: 1489325766
+      Shadeling_Run_2: 163107560
+      Shadeling_Walk_0: 462690743
+      Shadeling_Walk_1: 1287568398
+      Shadeling_Walk_2: 1303324413
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet
+  assetBundleName: 
+  assetBundleVariant: 

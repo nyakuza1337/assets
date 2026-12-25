@@ -1,0 +1,847 @@
+fileFormatVersion: 2
+guid: f36c6b0a4e09ed345893097445b6f87b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6281335228807005773
+    second: CaveMole_0
+  - first:
+      213: -7537750138176083345
+    second: CaveMole_1
+  - first:
+      213: -3293478523486932194
+    second: CaveMole_2
+  - first:
+      213: 5923791441073481357
+    second: CaveMole_3
+  - first:
+      213: -5823069238913351769
+    second: CaveMole_4
+  - first:
+      213: 1617887009637605512
+    second: CaveMole_5
+  - first:
+      213: 8693959138321115231
+    second: CaveMole_6
+  - first:
+      213: 5591728840006393407
+    second: CaveMole_7
+  - first:
+      213: 1877977654172023094
+    second: CaveMole_8
+  - first:
+      213: -76732718000668701
+    second: CaveMole_9
+  - first:
+      213: 4119244685360714064
+    second: CaveMole_10
+  - first:
+      213: 5661250550718225371
+    second: CaveMole_11
+  - first:
+      213: -8456231991675436072
+    second: CaveMole_12
+  - first:
+      213: -3487067832326919398
+    second: CaveMole_13
+  - first:
+      213: 8869584642362288643
+    second: CaveMole_14
+  - first:
+      213: -3232779382899489577
+    second: CaveMole_15
+  - first:
+      213: 8933115745542761912
+    second: CaveMole_16
+  - first:
+      213: 7049436639656375777
+    second: CaveMole_17
+  - first:
+      213: 7724453259256648715
+    second: CaveMole_18
+  - first:
+      213: -6651610062380643230
+    second: CaveMole_19
+  - first:
+      213: -5989669091292792531
+    second: CaveMole_20
+  - first:
+      213: 4329023440774250578
+    second: CaveMole_21
+  - first:
+      213: -308694086861810750
+    second: CaveMole_22
+  - first:
+      213: 394281646554798299
+    second: CaveMole_23
+  - first:
+      213: -5902437572181453706
+    second: CaveMole_24
+  - first:
+      213: 5592868266536909461
+    second: CaveMole_25
+  - first:
+      213: -3813478670931838126
+    second: CaveMole_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CaveMole_Anticipation_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36614c59ec154f647ae80698b893b7b1
+      internalID: -613447967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Anticipation_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 176
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01765a220efed8b4bb46710184c6b0e3
+      internalID: 270575751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Anticipation_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 176
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e22583c4ce70f64d8713c588a7d9148
+      internalID: 506522698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd720af2217cc0c4e80d841aaa3afe7e
+      internalID: 757465122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 154
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7321f6658a3354db1515de4bbd0f03
+      internalID: 1664444127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 154
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd4a6ad3f1a32847a6c7bd1a9c29740
+      internalID: 1118787686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b2acd56dac65b4db5fee76f6358e2d
+      internalID: -181731151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Death_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 132
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1169ec1a2a3918d4b9e27effc1acd431
+      internalID: -1508007468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Death_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 132
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93ab1199ada77ca418a0cf0cbe6b75d8
+      internalID: 1818446049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Emerge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 110
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74fcda32e663380488ad30ba16068097
+      internalID: 16344132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Emerge_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 110
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c201d19349901243bcf491b3d474a2b
+      internalID: 722417210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Emerge_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 110
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd428ea731ef184ba4c022ac16c29f2
+      internalID: 1508576211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03ba108870f0d834e94ca85374f4fe2e
+      internalID: 1291036118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 88
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8deb069df9c3861419ddb2462e99e7a7
+      internalID: -1249113408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 88
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71ae8446d745d10479c4404eed448f40
+      internalID: -1500085781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ab5cfe57282ee4d885e20bd72c29f3
+      internalID: 612124548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 66
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef3160606de72f49820db86d7133f7d
+      internalID: 723590128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 66
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a012d33bf996994581c7e1df07efacb
+      internalID: -1081691995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Mound_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 44
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31faf1514a8756a4e99bf90a8425a10a
+      internalID: -1336121763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Mound_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 44
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38487c5b8eba0804e966d02793e94ad9
+      internalID: -1945508800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Mound_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 44
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4106ebdedae0ea24790a513b3cc8ce9b
+      internalID: 600955993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 22
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11a44e6b5b8d134582cd01555285cf1
+      internalID: 1983023333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Run_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 22
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2e58847e56abcc45896b63193869012
+      internalID: 378310101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Run_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 22
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c325974db7cdeef4796ce24f22bc482d
+      internalID: 1468220238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 015727254b857ea46bbe9a43891f0d43
+      internalID: -377338974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccbc3b7326956d8409e2285f77de3a26
+      internalID: 393904969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveMole_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 26
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d1dbabb6c4578a478b6ad1d057bc763
+      internalID: -656536221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 27332c5199aba3e4a80259eec8d6ef5b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 80ebf1790e41caa4e9058913e1df188f, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CaveMole_Anticipation_0: -613447967
+      CaveMole_Anticipation_1: 270575751
+      CaveMole_Anticipation_2: 506522698
+      CaveMole_Attack_0: 757465122
+      CaveMole_Attack_1: 1664444127
+      CaveMole_Attack_2: 1118787686
+      CaveMole_Death_0: -181731151
+      CaveMole_Death_1: -1508007468
+      CaveMole_Death_2: 1818446049
+      CaveMole_Emerge_0: 16344132
+      CaveMole_Emerge_1: 722417210
+      CaveMole_Emerge_2: 1508576211
+      CaveMole_Hurt_0: 1291036118
+      CaveMole_Hurt_1: -1249113408
+      CaveMole_Hurt_2: -1500085781
+      CaveMole_Idle_0: 612124548
+      CaveMole_Idle_1: 723590128
+      CaveMole_Idle_2: -1081691995
+      CaveMole_Mound_0: -1336121763
+      CaveMole_Mound_1: -1945508800
+      CaveMole_Mound_2: 600955993
+      CaveMole_Run_0: 1983023333
+      CaveMole_Run_1: 378310101
+      CaveMole_Run_2: 1468220238
+      CaveMole_Walk_0: -377338974
+      CaveMole_Walk_1: 393904969
+      CaveMole_Walk_2: -656536221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet
+  assetBundleName: 
+  assetBundleVariant: 

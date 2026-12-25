@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: 9778b81720defa24895e3b326dd626c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7782388141689806999
+    second: Palm_0
+  - first:
+      213: -1026931430483012108
+    second: Palm_1
+  - first:
+      213: 2568428941986947164
+    second: Palm_2
+  - first:
+      213: -1232157959757138616
+    second: Palm_3
+  - first:
+      213: -2105388053974620974
+    second: Palm_4
+  - first:
+      213: -2860049287589171964
+    second: Palm_5
+  - first:
+      213: 7633818576820467617
+    second: Palm_6
+  - first:
+      213: 2740119269621210889
+    second: Palm_7
+  - first:
+      213: -3759379373945042935
+    second: Palm_8
+  - first:
+      213: -6946396364124919792
+    second: Palm_9
+  - first:
+      213: -7149582919991135428
+    second: Palm_10
+  - first:
+      213: -8145056233911142072
+    second: Palm_11
+  - first:
+      213: 6070094637918236313
+    second: Palm_12
+  - first:
+      213: 901992746496108903
+    second: Palm_13
+  - first:
+      213: 8498656414166288172
+    second: Palm_14
+  - first:
+      213: 1359798934410126213
+    second: Palm_15
+  - first:
+      213: -8597299744130764844
+    second: Palm_16
+  - first:
+      213: 629044305740322983
+    second: Palm_17
+  - first:
+      213: 7445764148129336314
+    second: Palm_18
+  - first:
+      213: 3322783450271501173
+    second: Palm_19
+  - first:
+      213: 23663078325791189
+    second: Palm_20
+  - first:
+      213: -78959444038258442
+    second: Palm_21
+  - first:
+      213: 12764913642633244
+    second: Palm_22
+  - first:
+      213: -6723787495366902950
+    second: Palm_23
+  - first:
+      213: 2263252222072920008
+    second: Palm_24
+  - first:
+      213: -6373093195818061768
+    second: Palm_25
+  - first:
+      213: -637595515528599591
+    second: Palm_26
+  - first:
+      213: 3870101840003559095
+    second: Palm_27
+  - first:
+      213: -7243177163934580523
+    second: Palm_28
+  - first:
+      213: 2973169348736480525
+    second: Palm_29
+  - first:
+      213: 4370277257843010543
+    second: Palm_30
+  - first:
+      213: 7682763961012055430
+    second: Palm_31
+  - first:
+      213: -5163774472155699665
+    second: Palm_32
+  - first:
+      213: -8359173917172690730
+    second: Palm_33
+  - first:
+      213: 3139245589479237068
+    second: Palm_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PalmFence_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cbf7af39fa203f46bc3072df9becf07
+      internalID: 780107331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6429c39fff7dbd943b115e18017ce6ec
+      internalID: -1572183514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4b6fbd4151ad7549828d900e6396049
+      internalID: 474302451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 472a32ab31ba57b47b6607f9068582c4
+      internalID: 74730220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea3bcd5b9eaa1c64d9a0deeb531b9f91
+      internalID: 692384099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313affef268d7324ba21974b7afc9485
+      internalID: -1084903339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2895dda469df7784880ce0bf1f74d4a8
+      internalID: 764359669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22909989f57b8784f949f0e1d3883f51
+      internalID: -1495730277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8466320c4630da942a1183313e1678c8
+      internalID: 2104959237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a3a1afcd293e8f47bab9d1ae319069a
+      internalID: -387882769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8259461464499884e85cc0b800c092c6
+      internalID: -837195752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2fd863970e22c447a25f21778e86fc9
+      internalID: 1092168090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c051f3ae155b2428145314c922e29f
+      internalID: -1377923639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9052e4fe532205b4b888e3004d18189d
+      internalID: -1432445797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 141172e1d2b4daa41b91521748391b21
+      internalID: -555930727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b24ef292998ec043824ef388dbc355c
+      internalID: 898604208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmFence_icon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1972a982937dddb49959e29b2b4fd150
+      internalID: -49010533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmPlank_icon
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 52
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d320f4cd952396540ab2df12bf8c09ec
+      internalID: 1107926043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ecad250dfe2da84495d03f720d3c46f
+      internalID: 1239754123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d78c71db55b5140ad25ade488dfb54
+      internalID: 1668042449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6558a2aa08e164842a35ef2880179ce5
+      internalID: -1954580068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79fe9549fd1a327488b8acb274a80b6b
+      internalID: 579243195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d475b0bf129c7e348b001678b63de534
+      internalID: 506383803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c097a29001f314cbc8bcdebe8a042b
+      internalID: -1949519716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72296f9d7324ac241815dc04702373c9
+      internalID: 1242118718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 893aa8973ccbcf14ead09aa48acb31fb
+      internalID: 346817525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56008cbd61d4209429e9b382462d008e
+      internalID: 900541025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2531f5ffc6909a641bf7acfdd216868d
+      internalID: 1684201630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6bbdce1b950a514a9e47ed17a56798d
+      internalID: 1185459092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db998245968117f4490ffcfa44f8d9b7
+      internalID: 1218780560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1afee17049ce5f94eb0bde895376b392
+      internalID: -685585238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6141247bfeeac8546b1fdec2d8650dbe
+      internalID: -255681662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 816112c3e923cb449ac8aea6214d558b
+      internalID: 1816914569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWall_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59666614b565fe34b9ad9e3ddd7a9331
+      internalID: 1117984472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PalmWood_icon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c3adacbf6e01934da01850212cee680
+      internalID: 1860954081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: db8b27b9573814a42b59c31a3d21b9bf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 61554f4ab95702a41b6e8cf6b36d02dc, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PalmFence_0: 780107331
+      PalmFence_1: -1572183514
+      PalmFence_10: -837195752
+      PalmFence_11: 1092168090
+      PalmFence_12: -1377923639
+      PalmFence_13: -1432445797
+      PalmFence_14: -555930727
+      PalmFence_15: 898604208
+      PalmFence_2: 474302451
+      PalmFence_3: 74730220
+      PalmFence_4: 692384099
+      PalmFence_5: -1084903339
+      PalmFence_6: 764359669
+      PalmFence_7: -1495730277
+      PalmFence_8: 2104959237
+      PalmFence_9: -387882769
+      PalmFence_icon: -49010533
+      PalmPlank_icon: 1107926043
+      PalmWall_0: 1239754123
+      PalmWall_1: 1668042449
+      PalmWall_10: 1185459092
+      PalmWall_11: 1218780560
+      PalmWall_12: -685585238
+      PalmWall_13: -255681662
+      PalmWall_14: 1816914569
+      PalmWall_15: 1117984472
+      PalmWall_2: -1954580068
+      PalmWall_3: 579243195
+      PalmWall_4: 506383803
+      PalmWall_5: -1949519716
+      PalmWall_6: 1242118718
+      PalmWall_7: 346817525
+      PalmWall_8: 900541025
+      PalmWall_9: 1684201630
+      PalmWood_icon: 1860954081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;PalmFence_0|Assets/Sprites/Wood/Palm/PalmFence_0.png;PalmFence_1|Assets/Sprites/Wood/Palm/PalmFence_1.png;PalmFence_2|Assets/Sprites/Wood/Palm/PalmFence_2.png;PalmFence_3|Assets/Sprites/Wood/Palm/PalmFence_3.png;PalmFence_4|Assets/Sprites/Wood/Palm/PalmFence_4.png;PalmFence_5|Assets/Sprites/Wood/Palm/PalmFence_5.png;PalmFence_6|Assets/Sprites/Wood/Palm/PalmFence_6.png;PalmFence_7|Assets/Sprites/Wood/Palm/PalmFence_7.png;PalmFence_8|Assets/Sprites/Wood/Palm/PalmFence_8.png;PalmFence_9|Assets/Sprites/Wood/Palm/PalmFence_9.png;PalmFence_10|Assets/Sprites/Wood/Palm/PalmFence_10.png;PalmFence_11|Assets/Sprites/Wood/Palm/PalmFence_11.png;PalmFence_12|Assets/Sprites/Wood/Palm/PalmFence_12.png;PalmFence_13|Assets/Sprites/Wood/Palm/PalmFence_13.png;PalmFence_14|Assets/Sprites/Wood/Palm/PalmFence_14.png;PalmFence_15|Assets/Sprites/Wood/Palm/PalmFence_15.png;PalmFence_icon|Assets/Sprites/Wood/Palm/PalmFence_icon.png;PalmPlank_icon|Assets/Sprites/Wood/Palm/PalmPlank_icon.png;PalmWall_0|Assets/Sprites/Wood/Palm/PalmWall_0.png;PalmWall_1|Assets/Sprites/Wood/Palm/PalmWall_1.png;PalmWall_2|Assets/Sprites/Wood/Palm/PalmWall_2.png;PalmWall_3|Assets/Sprites/Wood/Palm/PalmWall_3.png;PalmWall_4|Assets/Sprites/Wood/Palm/PalmWall_4.png;PalmWall_5|Assets/Sprites/Wood/Palm/PalmWall_5.png;PalmWall_6|Assets/Sprites/Wood/Palm/PalmWall_6.png;PalmWall_7|Assets/Sprites/Wood/Palm/PalmWall_7.png;PalmWall_8|Assets/Sprites/Wood/Palm/PalmWall_8.png;PalmWall_9|Assets/Sprites/Wood/Palm/PalmWall_9.png;PalmWall_10|Assets/Sprites/Wood/Palm/PalmWall_10.png;PalmWall_11|Assets/Sprites/Wood/Palm/PalmWall_11.png;PalmWall_12|Assets/Sprites/Wood/Palm/PalmWall_12.png;PalmWall_13|Assets/Sprites/Wood/Palm/PalmWall_13.png;PalmWall_14|Assets/Sprites/Wood/Palm/PalmWall_14.png;PalmWall_15|Assets/Sprites/Wood/Palm/PalmWall_15.png;PalmWood_icon|Assets/Sprites/Wood/Palm/PalmWood_icon.png
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,925 @@
+fileFormatVersion: 2
+guid: bcb1dd8f910992940840b974e6e84515
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8252294094963207131
+    second: InfectedWorm_0
+  - first:
+      213: -6339980454623097734
+    second: InfectedWorm_1
+  - first:
+      213: -878546285305718095
+    second: InfectedWorm_2
+  - first:
+      213: -8047138894563451727
+    second: InfectedWorm_3
+  - first:
+      213: -5947971218254278554
+    second: InfectedWorm_4
+  - first:
+      213: -2327104249811767498
+    second: InfectedWorm_5
+  - first:
+      213: 8848287149021496380
+    second: InfectedWorm_6
+  - first:
+      213: 8905342874151652000
+    second: InfectedWorm_7
+  - first:
+      213: -4354536736929608386
+    second: InfectedWorm_8
+  - first:
+      213: 2018428458321789563
+    second: InfectedWorm_9
+  - first:
+      213: -1634646177274338689
+    second: InfectedWorm_10
+  - first:
+      213: 3175086350555437861
+    second: InfectedWorm_11
+  - first:
+      213: -4259318857508688982
+    second: InfectedWorm_12
+  - first:
+      213: 9126007687843865299
+    second: InfectedWorm_13
+  - first:
+      213: 6092593886009685629
+    second: InfectedWorm_14
+  - first:
+      213: -7003004238843045249
+    second: InfectedWorm_15
+  - first:
+      213: -5666752649984822414
+    second: InfectedWorm_16
+  - first:
+      213: 9068673395013033615
+    second: InfectedWorm_17
+  - first:
+      213: 7228458142511982591
+    second: InfectedWorm_18
+  - first:
+      213: -3900575386892640511
+    second: InfectedWorm_19
+  - first:
+      213: 2837722075449111610
+    second: InfectedWorm_20
+  - first:
+      213: 3204311703714529549
+    second: InfectedWorm_21
+  - first:
+      213: -412028145484258719
+    second: InfectedWorm_22
+  - first:
+      213: 1180536411568309248
+    second: InfectedWorm_23
+  - first:
+      213: -8967370566565104709
+    second: InfectedWorm_24
+  - first:
+      213: -4023840049332121777
+    second: InfectedWorm_25
+  - first:
+      213: -1500472104708888415
+    second: InfectedWorm_26
+  - first:
+      213: -3158989825998434608
+    second: InfectedWorm_27
+  - first:
+      213: 537586896978773898
+    second: InfectedWorm_28
+  - first:
+      213: 1708500972670780903
+    second: InfectedWorm_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InfectedWorm_Anticipation_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f639047938b0e2c4284939741dca5aa2
+      internalID: -1517923349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Anticipation_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 288
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b823aa9ef6f44e746a39cb098f32e42a
+      internalID: -1473523978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Anticipation_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 119fd346e0700ba428ede26118fe72b9
+      internalID: -243282000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 332464989dfdf2e4994c66ff695e7b69
+      internalID: 1664578101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 256
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8eefdaa632647e49a7aab0c2a4af793
+      internalID: 400024621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 256
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a603652225b75774189767b70da0853c
+      internalID: -391220371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Bite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b901ebb4a79e6544bac5133f2b17e91a
+      internalID: -1336225040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Bite_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 224
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b6277adb08c0164b879d85d589904dc
+      internalID: -1149889730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Bite_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 224
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad2a16d5a6d60647a2b8586206fe6d4
+      internalID: -1842833297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c6262e16367d4459c577b3d632fa3d
+      internalID: -692243439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Death_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 192
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087efd5badfe7204f8e216efc09e1ca0
+      internalID: 2133657333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Death_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86bd1a7b607b6234a9aa9a6f76cd154c
+      internalID: -1398349797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Emerge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d6feb4decc08134c9493ba3ef46c851
+      internalID: -1460174565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Emerge_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 160
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47ce64769cdc8e64fa738709d55d278f
+      internalID: 986960755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Emerge_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42c9f6b0c1e1f9946a8b549527f83230
+      internalID: 1034872900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1689692c1ff4646805d697eb8e9105
+      internalID: 973660104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 128
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d4e418c41f48145bc6d901aca54d8b
+      internalID: 506713281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae8594ac844011243b5779511098a3e1
+      internalID: -1840884900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb5faeca95782b458868b400ff27600
+      internalID: -2070003000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c993f43ee5c51b428635f071ff0d22c
+      internalID: 1197717387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37a933184f9e13e45a200f6751bf1fb1
+      internalID: 1648200175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Mound_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0486e3ca6be8584abbcc18f75b15852
+      internalID: 1789876148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Mound_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 64
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6fd5465c5c927747abf0ca1ea03b4ca
+      internalID: -137012061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Mound_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a69deb68ea1d9a74b8c7dc9be8db7431
+      internalID: -1203738395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c56920717079dc74f88a91848c872d48
+      internalID: -2085920536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Run_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 973fdc52fdf9cc1498890702de9711ca
+      internalID: -1383596526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Run_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e65d207977203ea4fb1972864b33bf02
+      internalID: 1103461534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec2309757393a8f489b36b1b340ef663
+      internalID: -420870510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4030e91bb5d224095e0c5f80590fe4
+      internalID: -1038808269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InfectedWorm_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 46
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cdca85b0d0039f4aa22bbdb0f9fa066
+      internalID: -1092391169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a72dd1c9fab7b4e429396dd51264cd4d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 44199fabad5dc0e4c8aaf9a114ae248d, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      InfectedWorm_Anticipation_0: -1517923349
+      InfectedWorm_Anticipation_1: -1473523978
+      InfectedWorm_Anticipation_2: -243282000
+      InfectedWorm_Attack_0: 1664578101
+      InfectedWorm_Attack_1: 400024621
+      InfectedWorm_Attack_2: -391220371
+      InfectedWorm_Bite_0: -1336225040
+      InfectedWorm_Bite_1: -1149889730
+      InfectedWorm_Bite_2: -1842833297
+      InfectedWorm_Death_0: -692243439
+      InfectedWorm_Death_1: 2133657333
+      InfectedWorm_Death_2: -1398349797
+      InfectedWorm_Emerge_0: -1460174565
+      InfectedWorm_Emerge_1: 986960755
+      InfectedWorm_Emerge_2: 1034872900
+      InfectedWorm_Hurt_0: 973660104
+      InfectedWorm_Hurt_1: 506713281
+      InfectedWorm_Hurt_2: -1840884900
+      InfectedWorm_Idle_0: -2070003000
+      InfectedWorm_Idle_1: 1197717387
+      InfectedWorm_Idle_2: 1648200175
+      InfectedWorm_Mound_0: 1789876148
+      InfectedWorm_Mound_1: -137012061
+      InfectedWorm_Mound_2: -1203738395
+      InfectedWorm_Run_0: -2085920536
+      InfectedWorm_Run_1: -1383596526
+      InfectedWorm_Run_2: 1103461534
+      InfectedWorm_Walk_0: -420870510
+      InfectedWorm_Walk_1: -1038808269
+      InfectedWorm_Walk_2: -1092391169
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet
+  assetBundleName: 
+  assetBundleVariant: 

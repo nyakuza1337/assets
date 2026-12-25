@@ -1,0 +1,1100 @@
+fileFormatVersion: 2
+guid: b9586acaa5b5cba448cf90f70ae0d7c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -837433140190092898
+    second: Landmarks_0
+  - first:
+      213: 6831700268223090499
+    second: Landmarks_1
+  - first:
+      213: -1659913776034097204
+    second: Landmarks_2
+  - first:
+      213: 7553953515430150561
+    second: Landmarks_3
+  - first:
+      213: -2462341833722506340
+    second: Landmarks_4
+  - first:
+      213: 347410968769116926
+    second: Landmarks_5
+  - first:
+      213: 7080786627227741642
+    second: Landmarks_6
+  - first:
+      213: -6084934502310422015
+    second: Landmarks_7
+  - first:
+      213: -7832843982795294141
+    second: Landmarks_8
+  - first:
+      213: 8640693985508519513
+    second: Landmarks_9
+  - first:
+      213: -2006348212466333332
+    second: Landmarks_10
+  - first:
+      213: -30934405457106901
+    second: Landmarks_11
+  - first:
+      213: 9125308772257091622
+    second: Landmarks_12
+  - first:
+      213: 5409702722658480277
+    second: Landmarks_13
+  - first:
+      213: 8975276052966655445
+    second: Landmarks_14
+  - first:
+      213: -7872535998548042115
+    second: Landmarks_15
+  - first:
+      213: -8978872957273185481
+    second: Landmarks_16
+  - first:
+      213: -6630930346170214396
+    second: Landmarks_17
+  - first:
+      213: 8307698651501745722
+    second: Landmarks_18
+  - first:
+      213: -4943640130929855605
+    second: Landmarks_19
+  - first:
+      213: 9121981870223842207
+    second: Landmarks_20
+  - first:
+      213: -1053630269357557643
+    second: Landmarks_21
+  - first:
+      213: -8059077123629706281
+    second: Landmarks_22
+  - first:
+      213: -2972416408691628402
+    second: Landmarks_23
+  - first:
+      213: 6181316620571059291
+    second: Landmarks_24
+  - first:
+      213: 6891783867330809402
+    second: Landmarks_25
+  - first:
+      213: 6825437962195261918
+    second: Landmarks_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CampfireFlame_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 280
+        width: 10
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e46150ad066da4897149b0784c46d1
+      internalID: 876069516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CampfireFlame_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 280
+        width: 10
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f11528699076b9d4ab2c1c4bda307632
+      internalID: 48286821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CampfireFlame_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 280
+        width: 10
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e58acecb4ba64e44a18f2f13e8d97b0
+      internalID: 2102162924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CampfireFlame_3
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 280
+        width: 10
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b26ad432ad6839342b87fb727d69f478
+      internalID: -1888506960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveBurrow
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 280
+        width: 22
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7049e006eb2f0844f80944f3dcd11049
+      internalID: -145210725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveHole
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 278
+        width: 30
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59026ada2895aa24bb6fa2be07932397
+      internalID: 388329900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveNote
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 285
+        width: 12
+        height: 9
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3be2b78b064def84e89e49bce4ae783d
+      internalID: -1743255793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveStalagmite
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 268
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.115384616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32fd5f073f6ed0a4ea8073582625f6c7
+      internalID: 1824371296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CaveStalagmiteSmall
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 278
+        width: 11
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 960a24f41a2b12f47a0f82935f936f9f
+      internalID: 1985701650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChestLock
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 286
+        width: 7
+        height: 8
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd69970cc99661438ba99e41e1b2e46
+      internalID: 1654900619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkAltar
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 246
+        width: 24
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac182e65032b5745aa3c7ea5006568b
+      internalID: 704536285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkBridgePile
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 254
+        width: 16
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5, y: 1.6666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e922332b00fd948b88b2fec9471299
+      internalID: -516818658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkBridgePost
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 252
+        width: 6
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8417f94d20e5d448a1f2a6bdadd015
+      internalID: 1283410542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkCampfireAsh
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 250
+        width: 20
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366e196723f0f6d4b80fa17f17c113a1
+      internalID: 1419826563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkCaveEntrance
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 226
+        width: 44
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12c2b3d3f20f47540a58295ecf308eb0
+      internalID: -952265586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkCaveExit
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 16
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0dd2faba47f1214a97a19c468a076df
+      internalID: -2119867777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkCaveShaft
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 204
+        width: 26
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3bc246e2d023574eb7075d39d21521c
+      internalID: 1499284801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkRuins
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 194
+        width: 18
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01203a07e6e4654ea54dcfc4a943d70
+      internalID: -607798902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkShipMast
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 86
+        width: 40
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.078125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f0bf459ea02e64d8d38d45fb739721
+      internalID: -608009474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkShipwreck
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 120
+        width: 52
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 617ee22c38879a24bb784478fdd78d49
+      internalID: -1361895931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkStandingStone
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 120
+        width: 18
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a43a7e50b9c838478a5e30a00348ebf
+      internalID: 1559534419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkTent
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 120
+        width: 32
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c65b6bf465d8df46af6d44078e58c69
+      internalID: 237177849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkTrader
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 22
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 643afb136a09eea4d8083ac480691211
+      internalID: -1341220535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkTrader_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 57
+        width: 22
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c13c7b54e9052f4b8fe3b93a8fafd20
+      internalID: 1008516754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkTrader_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 57
+        width: 22
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c54ea848262e044830c949eed5d169
+      internalID: 1082772613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkWell
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 42
+        width: 26
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11904762}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b4898c3794c023458a8fb2d303226eb
+      internalID: -1276320023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MineSupport
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 54
+        width: 18
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 300d114ccdbc8ae448f8ca3c42260ef5
+      internalID: -5504165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkWaystone
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 44
+        width: 18
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 361d08ca14be18a478bf756ceef8bc12
+      internalID: -1046450021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkWaystoneRunes
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 44
+        width: 18
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6e1a46e824b1043b53bce512029cd6
+      internalID: -382193694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerShaftBoards
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 44
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d01c4c07c5f804980474141342d53a
+      internalID: -1823059688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkWaystoneIcon
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 68
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2884d2f36577746b57650a818e2453
+      internalID: 933195417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BuriedCache
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 22
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0896504f89b80914b925d546ac70cafe
+      internalID: 1084026893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostBerryBush
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c363b14cf48eef84081ec80707195ff7
+      internalID: -2071600181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostBerryBushPicked
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 251
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f1aba582e248254abad1658d043ff44
+      internalID: 1269493989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlassLanternWorld
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 246
+        width: 14
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a061141fe9d5540ad937337187eb85
+      internalID: -2044879448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceHole
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 252
+        width: 18
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6415b72cf941ffb4282f921eb3e6dd16
+      internalID: 1734945000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkFrozenBeast
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 180
+        width: 60
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09090909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0e9419a2fc4e6a41afe18b00eae26fa
+      internalID: -983511866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LandmarkRibcage
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 152
+        width: 64
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5f9fe3459d7414bb6fc28117d35c6f
+      internalID: 37662607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 59dc5a0c7b1cb884cad7cef8324adfa2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: f32c7cd749668ed4d917b8a70af25739, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BuriedCache: 1084026893
+      CampfireFlame_0: 876069516
+      CampfireFlame_1: 48286821
+      CampfireFlame_2: 2102162924
+      CampfireFlame_3: -1888506960
+      CaveBurrow: -145210725
+      CaveHole: 388329900
+      CaveNote: -1743255793
+      CaveStalagmite: 1824371296
+      CaveStalagmiteSmall: 1985701650
+      ChestLock: 1654900619
+      FrostBerryBush: -2071600181
+      FrostBerryBushPicked: 1269493989
+      GlassLanternWorld: -2044879448
+      IceHole: 1734945000
+      LandmarkAltar: 704536285
+      LandmarkBridgePile: -516818658
+      LandmarkBridgePost: 1283410542
+      LandmarkCampfireAsh: 1419826563
+      LandmarkCaveEntrance: -952265586
+      LandmarkCaveExit: -2119867777
+      LandmarkCaveShaft: 1499284801
+      LandmarkFrozenBeast: -983511866
+      LandmarkRibcage: 37662607
+      LandmarkRuins: -607798902
+      LandmarkShipMast: -608009474
+      LandmarkShipwreck: -1361895931
+      LandmarkStandingStone: 1559534419
+      LandmarkTent: 237177849
+      LandmarkTrader: -1341220535
+      LandmarkTrader_0: 1008516754
+      LandmarkTrader_1: 1082772613
+      LandmarkWaystone: -1046450021
+      LandmarkWaystoneIcon: 933195417
+      LandmarkWaystoneRunes: -382193694
+      LandmarkWell: -1276320023
+      MineSupport: -5504165
+      MinerShaftBoards: -1823059688
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;BuriedCache|Assets/Sprites/Landmarks/BuriedCache.png;CampfireFlame_0|Assets/Sprites/Landmarks/CampfireFlame_0.png;CampfireFlame_1|Assets/Sprites/Landmarks/CampfireFlame_1.png;CampfireFlame_2|Assets/Sprites/Landmarks/CampfireFlame_2.png;CampfireFlame_3|Assets/Sprites/Landmarks/CampfireFlame_3.png;CaveBurrow|Assets/Sprites/Landmarks/CaveBurrow.png;CaveHole|Assets/Sprites/Landmarks/CaveHole.png;CaveNote|Assets/Sprites/Landmarks/CaveNote.png;CaveStalagmite|Assets/Sprites/Landmarks/CaveStalagmite.png;CaveStalagmiteSmall|Assets/Sprites/Landmarks/CaveStalagmiteSmall.png;ChestLock|Assets/Sprites/Landmarks/ChestLock.png;FrostBerryBush|Assets/Sprites/Landmarks/FrostBerryBush.png;FrostBerryBushPicked|Assets/Sprites/Landmarks/FrostBerryBushPicked.png;GlassLanternWorld|Assets/Sprites/Landmarks/GlassLanternWorld.png;IceHole|Assets/Sprites/Landmarks/IceHole.png;LandmarkAltar|Assets/Sprites/Landmarks/LandmarkAltar.png;LandmarkBridgePile|Assets/Sprites/Landmarks/LandmarkBridgePile.png;LandmarkBridgePost|Assets/Sprites/Landmarks/LandmarkBridgePost.png;LandmarkCampfireAsh|Assets/Sprites/Landmarks/LandmarkCampfireAsh.png;LandmarkCaveEntrance|Assets/Sprites/Landmarks/LandmarkCaveEntrance.png;LandmarkCaveExit|Assets/Sprites/Landmarks/LandmarkCaveExit.png;LandmarkCaveShaft|Assets/Sprites/Landmarks/LandmarkCaveShaft.png;LandmarkFrozenBeast|Assets/Sprites/Landmarks/LandmarkFrozenBeast.png;LandmarkRibcage|Assets/Sprites/Landmarks/LandmarkRibcage.png;LandmarkRuins|Assets/Sprites/Landmarks/LandmarkRuins.png;LandmarkShipMast|Assets/Sprites/Landmarks/LandmarkShipMast.png;LandmarkShipwreck|Assets/Sprites/Landmarks/LandmarkShipwreck.png;LandmarkStandingStone|Assets/Sprites/Landmarks/LandmarkStandingStone.png;LandmarkTent|Assets/Sprites/Landmarks/LandmarkTent.png;LandmarkTrader|Assets/Sprites/Landmarks/LandmarkTrader.png;LandmarkTrader_0|Assets/Sprites/Landmarks/LandmarkTrader_0.png;LandmarkTrader_1|Assets/Sprites/Landmarks/LandmarkTrader_1.png;LandmarkWaystone|Assets/Sprites/Landmarks/LandmarkWaystone.png;LandmarkWaystoneIcon|Assets/Sprites/Landmarks/LandmarkWaystoneIcon.png;LandmarkWaystoneRunes|Assets/Sprites/Landmarks/LandmarkWaystoneRunes.png;LandmarkWell|Assets/Sprites/Landmarks/LandmarkWell.png;MineSupport|Assets/Sprites/Landmarks/MineSupport.png;MinerShaftBoards|Assets/Sprites/Landmarks/MinerShaftBoards.png
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1661 @@
+fileFormatVersion: 2
+guid: 7ea2eaf08106c7e4e833761200e71813
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 452618296375642189
+    second: Treant_0
+  - first:
+      213: 2802698252484520123
+    second: Treant_1
+  - first:
+      213: 1762952952133541239
+    second: Treant_2
+  - first:
+      213: 7306959807064548736
+    second: Treant_3
+  - first:
+      213: -7853897383408502980
+    second: Treant_4
+  - first:
+      213: 4553327804227020679
+    second: Treant_5
+  - first:
+      213: -8150130879561444080
+    second: Treant_6
+  - first:
+      213: 1013153841848615866
+    second: Treant_7
+  - first:
+      213: -3921940141616474424
+    second: Treant_8
+  - first:
+      213: 9017168392218630051
+    second: Treant_9
+  - first:
+      213: 7834524896803969333
+    second: Treant_10
+  - first:
+      213: 8456443260749201103
+    second: Treant_11
+  - first:
+      213: -502826858534144808
+    second: Treant_12
+  - first:
+      213: 87992436225207369
+    second: Treant_13
+  - first:
+      213: 1426024505783647487
+    second: Treant_14
+  - first:
+      213: 119459186507345056
+    second: Treant_15
+  - first:
+      213: -7107410120807180342
+    second: Treant_16
+  - first:
+      213: -5342397917903496963
+    second: Treant_17
+  - first:
+      213: 154614050774530001
+    second: Treant_18
+  - first:
+      213: 4684579308627365064
+    second: Treant_19
+  - first:
+      213: 2318475468513878269
+    second: Treant_20
+  - first:
+      213: 4558886421119669623
+    second: Treant_21
+  - first:
+      213: 7755661320838220484
+    second: Treant_22
+  - first:
+      213: -7712481994676900429
+    second: Treant_23
+  - first:
+      213: 7886796903907784586
+    second: Treant_24
+  - first:
+      213: 8002175343122481285
+    second: Treant_25
+  - first:
+      213: 6877625612881360220
+    second: Treant_26
+  - first:
+      213: 5820549483937630384
+    second: Treant_27
+  - first:
+      213: 7234335989705070508
+    second: Treant_28
+  - first:
+      213: 2126949381070360823
+    second: Treant_29
+  - first:
+      213: -862318286949343934
+    second: Treant_30
+  - first:
+      213: 4280346237566407435
+    second: Treant_31
+  - first:
+      213: 1605290994317247831
+    second: Treant_32
+  - first:
+      213: -7715143992179208247
+    second: Treant_33
+  - first:
+      213: 3662460391109197539
+    second: Treant_34
+  - first:
+      213: -8202370754752025898
+    second: Treant_35
+  - first:
+      213: -7989097169094372157
+    second: Treant_36
+  - first:
+      213: 1991286641296728061
+    second: Treant_37
+  - first:
+      213: -2380240315009135245
+    second: Treant_38
+  - first:
+      213: 7220584956590624653
+    second: Treant_39
+  - first:
+      213: -4991375690571994502
+    second: Treant_40
+  - first:
+      213: 7857227646550939764
+    second: Treant_41
+  - first:
+      213: -7477494427356329431
+    second: Treant_42
+  - first:
+      213: -4899746033338438691
+    second: Treant_43
+  - first:
+      213: 4654112342497670699
+    second: Treant_44
+  - first:
+      213: 8346187298850964706
+    second: Treant_45
+  - first:
+      213: 6283740358531893576
+    second: Treant_46
+  - first:
+      213: -8251683835261545150
+    second: Treant_47
+  - first:
+      213: 3322929132751206150
+    second: Treant_48
+  - first:
+      213: -7180349907856296391
+    second: Treant_49
+  - first:
+      213: 2497770084917214952
+    second: Treant_50
+  - first:
+      213: 635183877829347398
+    second: Treant_51
+  - first:
+      213: -8060917600277152521
+    second: Treant_52
+  - first:
+      213: 6851162832003734209
+    second: Treant_53
+  - first:
+      213: 4604298004747892808
+    second: Treant_54
+  - first:
+      213: -8401414515938756230
+    second: Treant_55
+  - first:
+      213: 1928314570851062127
+    second: Treant_56
+  - first:
+      213: 8437985978166951560
+    second: Treant_57
+  - first:
+      213: -4348617054208157609
+    second: Treant_58
+  - first:
+      213: 2428508296344653222
+    second: Treant_59
+  - first:
+      213: 1779437208637923074
+    second: Treant_60
+  - first:
+      213: 1811014391212377839
+    second: Treant_61
+  - first:
+      213: 8340197496523238819
+    second: Treant_62
+  - first:
+      213: -8613989284463289490
+    second: Treant_63
+  - first:
+      213: 5600756536635732778
+    second: Treant_64
+  - first:
+      213: 3233332011822692219
+    second: Treant_65
+  - first:
+      213: 7148991702027907054
+    second: Treant_66
+  - first:
+      213: 6937420874019678178
+    second: Treant_67
+  - first:
+      213: 1457097110556699082
+    second: Treant_68
+  - first:
+      213: -8872274218980186005
+    second: Treant_69
+  - first:
+      213: 7670972956993990573
+    second: Treant_70
+  - first:
+      213: 8603630712882821418
+    second: Treant_71
+  - first:
+      213: 4317679994407956528
+    second: Treant_72
+  - first:
+      213: 1583983721404038205
+    second: Treant_73
+  - first:
+      213: -8538437347698955745
+    second: Treant_74
+  - first:
+      213: -2446042447852226919
+    second: Treant_75
+  - first:
+      213: -8531572158521365889
+    second: Treant_76
+  - first:
+      213: -7335223128355564184
+    second: Treant_77
+  - first:
+      213: -2975604737587109460
+    second: Treant_78
+  - first:
+      213: 9177714415742611788
+    second: Treant_79
+  - first:
+      213: -5757607585821182784
+    second: Treant_80
+  - first:
+      213: -1329039230068419280
+    second: Treant_81
+  - first:
+      213: 4549454199219407520
+    second: Treant_82
+  - first:
+      213: -7462660567527663554
+    second: Treant_83
+  - first:
+      213: 1112788614061788437
+    second: Treant_84
+  - first:
+      213: 1609864113874025022
+    second: Treant_85
+  - first:
+      213: 2001133288382166016
+    second: Treant_86
+  - first:
+      213: -7910754509904845109
+    second: Treant_87
+  - first:
+      213: -880439059115638607
+    second: Treant_88
+  - first:
+      213: -1940851468535406823
+    second: Treant_89
+  - first:
+      213: 669851635395533738
+    second: Treant_90
+  - first:
+      213: -8365658162388583194
+    second: Treant_91
+  - first:
+      213: -8926672672133970875
+    second: Treant_92
+  - first:
+      213: 3047738279851760655
+    second: Treant_93
+  - first:
+      213: -8819873067547785300
+    second: Treant_94
+  - first:
+      213: -7435991312968423519
+    second: Treant_95
+  - first:
+      213: 6598690089328062240
+    second: Treant_96
+  - first:
+      213: -4567405801525507299
+    second: Treant_97
+  - first:
+      213: 5902841821717554087
+    second: Treant_98
+  - first:
+      213: -4315149246100307810
+    second: Treant_99
+  - first:
+      213: -6681698900178488977
+    second: Treant_100
+  - first:
+      213: 8378144986121403613
+    second: Treant_101
+  - first:
+      213: -4160758152804673102
+    second: Treant_102
+  - first:
+      213: 6263737013351027532
+    second: Treant_103
+  - first:
+      213: 1342576301862775996
+    second: Treant_104
+  - first:
+      213: -7334667376407890498
+    second: Treant_105
+  - first:
+      213: -4891350039405948877
+    second: Treant_106
+  - first:
+      213: 3347888728411595361
+    second: Treant_107
+  - first:
+      213: 1140926701398313744
+    second: Treant_108
+  - first:
+      213: 2659551065716360730
+    second: Treant_109
+  - first:
+      213: -1664857693691878469
+    second: Treant_110
+  - first:
+      213: 1630145048206230623
+    second: Treant_111
+  - first:
+      213: -552686001297708537
+    second: Treant_112
+  - first:
+      213: 7200179467822249791
+    second: Treant_113
+  - first:
+      213: 4921419883663121786
+    second: Treant_114
+  - first:
+      213: 2998365045163837087
+    second: Treant_115
+  - first:
+      213: 555184104299839330
+    second: Treant_116
+  - first:
+      213: -6384108240309635128
+    second: Treant_117
+  - first:
+      213: -3147412022715510482
+    second: Treant_118
+  - first:
+      213: 113427124408312329
+    second: Treant_119
+  - first:
+      213: 2744240876186886234
+    second: Treant_120
+  - first:
+      213: 2340133496950918253
+    second: Treant_121
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.045454547}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Treant_cast_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d80e76992f1bff4480b6677cf6d1c3e
+      internalID: 2128269604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_cast_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 630
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75821f1bfaa3d2d43bc673e36c4424e3
+      internalID: -981834403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_cast_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 630
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 233a73c4891f0c34d9376cff52b41387
+      internalID: -1995083602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_cast2_0
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 630
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6516c4e7332653e4d8b9611daafe0890
+      internalID: 1779706142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_cast2_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 630
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d9ffbccccb0eb45a577387e39599e6
+      internalID: 48849949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_cast2_2
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 630
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d614c4ff4616c39419d8a6f826188052
+      internalID: -1535839782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_collapse_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85a0af5b82b15684cb88941c42c0550c
+      internalID: 92253080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_collapse_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 540
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28ca6641404fe4045b7b8e98cb8cba05
+      internalID: 766352939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_collapse2_0
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 540
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ced0c42847913a40aa9687c3f69b369
+      internalID: 1130511064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_collapse2_1
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 540
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8504cc4e0ac668e40803e551dbae9428
+      internalID: -1633890651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_death_0
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 540
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d43881132b5044d885f51679faf161
+      internalID: 1659950795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_death_1
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 540
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd9884bc64ce03446814602b9df9c7a1
+      internalID: -1268774616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_death_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 540
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8470c7ab8051864429ba1488b4e1cc22
+      internalID: -261723583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_death2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b673b0042c27e5a4198e2d9bdbb0f19a
+      internalID: -1976182587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_death2_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 450
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3010dcfa12a62274098d883f77dd3c73
+      internalID: 2130293425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_death2_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 450
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3488e441edb141b41850a50da2648bba
+      internalID: -1276911426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_down_0
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 450
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6805dbbb0aadc83469d4c029175d9e59
+      internalID: 393100145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_down_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 450
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9d32d904455464f9a020daa78e474d
+      internalID: -626603322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_down2_0
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 450
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c242585f7f44c0488e18f324df75d33
+      internalID: -50356274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_down2_1
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 450
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4478b9c2954850749b301bb827438997
+      internalID: -1800843326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_emerge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5bf22c69c844b0418ca3c7def41eabe
+      internalID: -70146268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_emerge_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 360
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4db80d2cb8c6a347a231290cd3c8894
+      internalID: -621920404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_emerge_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 360
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79596696a031b0d41b422ceda2a665b3
+      internalID: 929803974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_emerge_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 360
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c81b18cb14a3f946988faff35da2bb5
+      internalID: 62394663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_idle_0
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 360
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbb88040462e9ff4886c6b1ad2f2350a
+      internalID: -1629005398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_idle_1
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 360
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a179bbc663886054caaa5c9de6c243e8
+      internalID: -1822539466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_idle_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 360
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2956f7a61174d834e8680a9b99be81ef
+      internalID: -304282524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_idle2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f06c2fdf33ffec44f94025e63a12a6a9
+      internalID: -1035246016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_idle2_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 270
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a2f7b6de184b5448bba1d3f7398685a
+      internalID: 1008782085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_idle2_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 270
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1c7b3ac48a92a42b227efcd4a7d8b2
+      internalID: -1253722366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_roar_0
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 270
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97c509728d790ae439f288303dc5224e
+      internalID: -858135535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_roar_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 270
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01fdbe0f33da81d479dc44af80caef8d
+      internalID: -1930664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_roar2_0
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 270
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2760a6d237e7be44caf4afc82536fc7c
+      internalID: 1905454439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_roar2_1
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 270
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c17c396ff5028240987859656587c1e
+      internalID: 1786329627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_slam_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2beb627228b99904c8ddf0b232d66de9
+      internalID: -123520969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_slam_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 180
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d2c67b17a110447b08c8cf1a235e14
+      internalID: -1603690821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_slam2_0
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 180
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e4abcd9ba57a647ac19334dac6e5cb
+      internalID: 810661357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_slam2_1
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 180
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa38e49f574c3f544ac4a6e106d6f635
+      internalID: 735554834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 180
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b88ca433c577e449e8501b3a6f69f5
+      internalID: 753551182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 180
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85efa9c8a2f5c4e499f8035da02a1f7d
+      internalID: 1682198173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_walk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac10c10f82be7a498d5ec850be41844
+      internalID: -75034962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_walk_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 90
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bea9524be9eec8439568375cac36c73
+      internalID: -1726573535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_walk_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 90
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8174cfffd17f2c41a5f473a04a9d62a
+      internalID: 656803150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_walk2_0
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 90
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0deeb2c37b2b9f540aa8298f1abc0629
+      internalID: -1446831042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_walk2_1
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 90
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b52ddf3049a32814ea32971f27aad8ae
+      internalID: -45297569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_walk2_2
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 90
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c244d19268e9ac47a391a541cc7e740
+      internalID: -1195663135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_windup_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3971a163489f9c4e9f021b192033523
+      internalID: 1242694723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_windup_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd7466a917c953245b2c507f78ce551c
+      internalID: 1342514075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_windup2_0
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7835a43bb186f914d902e9f0fffc3dc9
+      internalID: 1458934342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Treant_windup2_1
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.045454547}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a5245db6f7e6e94092a0e8eb5e1c0dd
+      internalID: -2114561424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d359341ff8be4ac4798e033a7d83bd17
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 6c404b46c9fb22b4782a968bc7885ac4, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Treant_cast2_0: 1779706142
+      Treant_cast2_1: 48849949
+      Treant_cast2_2: -1535839782
+      Treant_cast_0: 2128269604
+      Treant_cast_1: -981834403
+      Treant_cast_2: -1995083602
+      Treant_collapse2_0: 1130511064
+      Treant_collapse2_1: -1633890651
+      Treant_collapse_0: 92253080
+      Treant_collapse_1: 766352939
+      Treant_death2_0: -1976182587
+      Treant_death2_1: 2130293425
+      Treant_death2_2: -1276911426
+      Treant_death_0: 1659950795
+      Treant_death_1: -1268774616
+      Treant_death_2: -261723583
+      Treant_down2_0: -50356274
+      Treant_down2_1: -1800843326
+      Treant_down_0: 393100145
+      Treant_down_1: -626603322
+      Treant_emerge_0: -70146268
+      Treant_emerge_1: -621920404
+      Treant_emerge_2: 929803974
+      Treant_emerge_3: 62394663
+      Treant_idle2_0: -1035246016
+      Treant_idle2_1: 1008782085
+      Treant_idle2_2: -1253722366
+      Treant_idle_0: -1629005398
+      Treant_idle_1: -1822539466
+      Treant_idle_2: -304282524
+      Treant_roar2_0: 1905454439
+      Treant_roar2_1: 1786329627
+      Treant_roar_0: -858135535
+      Treant_roar_1: -1930664
+      Treant_slam2_0: 810661357
+      Treant_slam2_1: 735554834
+      Treant_slam_0: -123520969
+      Treant_slam_1: -1603690821
+      Treant_sleep_0: 753551182
+      Treant_sleep_1: 1682198173
+      Treant_walk2_0: -1446831042
+      Treant_walk2_1: -45297569
+      Treant_walk2_2: -1195663135
+      Treant_walk_0: -75034962
+      Treant_walk_1: -1726573535
+      Treant_walk_2: 656803150
+      Treant_windup2_0: 1458934342
+      Treant_windup2_1: -2114561424
+      Treant_windup_0: 1242694723
+      Treant_windup_1: 1342514075
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet
+  assetBundleName: 
+  assetBundleVariant: 

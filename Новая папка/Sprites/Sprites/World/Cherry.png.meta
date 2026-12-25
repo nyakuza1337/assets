@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: 88ed7c0aa0c4dfa4cabc396957d38ada
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1435901459259225544
+    second: Cherry_0
+  - first:
+      213: -4791731822471050464
+    second: Cherry_1
+  - first:
+      213: 1034195916774038944
+    second: Cherry_2
+  - first:
+      213: -1489388738462550693
+    second: Cherry_3
+  - first:
+      213: 463206273958285660
+    second: Cherry_4
+  - first:
+      213: 5068302325122586974
+    second: Cherry_5
+  - first:
+      213: -4220644928825619919
+    second: Cherry_6
+  - first:
+      213: 6123082216517926836
+    second: Cherry_7
+  - first:
+      213: -5259354032910510348
+    second: Cherry_8
+  - first:
+      213: -1091327069491354697
+    second: Cherry_9
+  - first:
+      213: 5903812477125551006
+    second: Cherry_10
+  - first:
+      213: -8602083566131301879
+    second: Cherry_11
+  - first:
+      213: -7779753798395512618
+    second: Cherry_12
+  - first:
+      213: -5725225845099075398
+    second: Cherry_13
+  - first:
+      213: 2980404247699295328
+    second: Cherry_14
+  - first:
+      213: 2402024172576410552
+    second: Cherry_15
+  - first:
+      213: -8580386250965654616
+    second: Cherry_16
+  - first:
+      213: 4187006952295317079
+    second: Cherry_17
+  - first:
+      213: 6359967883952795130
+    second: Cherry_18
+  - first:
+      213: -1954819473521338133
+    second: Cherry_19
+  - first:
+      213: 9057711126899036037
+    second: Cherry_20
+  - first:
+      213: 9138394109492572625
+    second: Cherry_21
+  - first:
+      213: -3083266744466960677
+    second: Cherry_22
+  - first:
+      213: -2016646776678350732
+    second: Cherry_23
+  - first:
+      213: -4953189830427127148
+    second: Cherry_24
+  - first:
+      213: -3208091823684546390
+    second: Cherry_25
+  - first:
+      213: -7565736876995552091
+    second: Cherry_26
+  - first:
+      213: -7478540040343631665
+    second: Cherry_27
+  - first:
+      213: -3584226212298059482
+    second: Cherry_28
+  - first:
+      213: -8948541082919923379
+    second: Cherry_29
+  - first:
+      213: 6523726285978036710
+    second: Cherry_30
+  - first:
+      213: 558221803259446210
+    second: Cherry_31
+  - first:
+      213: 6952415898971001452
+    second: Cherry_32
+  - first:
+      213: -8564412464218400095
+    second: Cherry_33
+  - first:
+      213: 8216510214458552940
+    second: Cherry_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CherryFence_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b60f9f79fd2d92444b1ee5761c061ae2
+      internalID: 1018381109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3138884d52790c94b959360521177105
+      internalID: -846780305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77041125fb911034ea49d33367adec6c
+      internalID: 1241513716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 964c7e37c308c4a44aabd8f39ee09704
+      internalID: -257032108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90bf18d324260ad4bb39611a206c4fbe
+      internalID: -441982542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87b7f291d2c3227488afa5dd6da40a2b
+      internalID: -1289455309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d21359f60ed6041b3ef19b470dc8cf
+      internalID: -1582754690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156116cb4ff6c0b4faefe37a1159edc1
+      internalID: 1572061219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b2ccaf7ed6529e44bde9207193c72d2
+      internalID: 588728299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 799562250c7aac44fa8d46f3f2d3854e
+      internalID: 1929951471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcebe456a3915944798fa0c4ff82ba00
+      internalID: -1427657291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8b9d4c1c453c74d8f1073b7be389af
+      internalID: 1582074207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e9b2baf1df5d474ea43a4d7a96607e6
+      internalID: -1771765600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 414aae153ccaf044abcd2072abcb6e0b
+      internalID: 1626959511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87861e76f10a4aa44a732fa0326bfaad
+      internalID: -1635471920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 696c0e4fd4dc98c4c86d0c6322c873ef
+      internalID: -1969717795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryFence_icon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47293a8bec3641043abc2cc3e3801a0a
+      internalID: 494292019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryPlank_icon
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 52
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16898c6ab5ee415499814887cdec3bef
+      internalID: 104981927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f745ed5f3344be4aa42a9fdaa02af6e
+      internalID: -1068998094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6645f64a59f9c6b4bbb9571e46fc3257
+      internalID: 1150490896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e0e8f42c8703194f87c5a2476e63aa1
+      internalID: 852156263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de678c3e97ce86049beb3e109fc6608d
+      internalID: 277539724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f58b97e2f7b9c0c4cbaaea0e9071332c
+      internalID: 1258855305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730b65387cfbe5648a9924ad94ae4f16
+      internalID: 1030810477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b13d03b4ab8e48c41839912ca59baf90
+      internalID: 302015994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eee7a683be0c94b42b616fc05a11b3c3
+      internalID: 1759239370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47e03124469ca0a4198812f94cfbbc80
+      internalID: 499060633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2eb7698adc798c4bb8fd640ed5c83fa
+      internalID: -1624554596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61681f6232c9e3c4fb5eba7098a3b215
+      internalID: 1452857191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54872ef54cc63f748a5a12adc82cc404
+      internalID: -488718823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dfd07cc1f49e984fb8d3e7bb41e02c8
+      internalID: -574602871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 880722f2d2d283542be7538c5dcb9241
+      internalID: -1814721086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e675107786b63242a83c27d123c5842
+      internalID: 810707998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWall_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d7d5ed9801bff41839dadfa2e884c7
+      internalID: 1671170484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CherryWood_icon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b2181c1c8002ae45a6e74f8f355a714
+      internalID: 2097581721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b885b2c19caa97946b1585ab13f7e755
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 10e92084c5fee1740b8490e936976cad, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CherryFence_0: 1018381109
+      CherryFence_1: -846780305
+      CherryFence_10: -1427657291
+      CherryFence_11: 1582074207
+      CherryFence_12: -1771765600
+      CherryFence_13: 1626959511
+      CherryFence_14: -1635471920
+      CherryFence_15: -1969717795
+      CherryFence_2: 1241513716
+      CherryFence_3: -257032108
+      CherryFence_4: -441982542
+      CherryFence_5: -1289455309
+      CherryFence_6: -1582754690
+      CherryFence_7: 1572061219
+      CherryFence_8: 588728299
+      CherryFence_9: 1929951471
+      CherryFence_icon: 494292019
+      CherryPlank_icon: 104981927
+      CherryWall_0: -1068998094
+      CherryWall_1: 1150490896
+      CherryWall_10: 1452857191
+      CherryWall_11: -488718823
+      CherryWall_12: -574602871
+      CherryWall_13: -1814721086
+      CherryWall_14: 810707998
+      CherryWall_15: 1671170484
+      CherryWall_2: 852156263
+      CherryWall_3: 277539724
+      CherryWall_4: 1258855305
+      CherryWall_5: 1030810477
+      CherryWall_6: 302015994
+      CherryWall_7: 1759239370
+      CherryWall_8: 499060633
+      CherryWall_9: -1624554596
+      CherryWood_icon: 2097581721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;CherryFence_0|Assets/Sprites/Wood/Cherry/CherryFence_0.png;CherryFence_1|Assets/Sprites/Wood/Cherry/CherryFence_1.png;CherryFence_2|Assets/Sprites/Wood/Cherry/CherryFence_2.png;CherryFence_3|Assets/Sprites/Wood/Cherry/CherryFence_3.png;CherryFence_4|Assets/Sprites/Wood/Cherry/CherryFence_4.png;CherryFence_5|Assets/Sprites/Wood/Cherry/CherryFence_5.png;CherryFence_6|Assets/Sprites/Wood/Cherry/CherryFence_6.png;CherryFence_7|Assets/Sprites/Wood/Cherry/CherryFence_7.png;CherryFence_8|Assets/Sprites/Wood/Cherry/CherryFence_8.png;CherryFence_9|Assets/Sprites/Wood/Cherry/CherryFence_9.png;CherryFence_10|Assets/Sprites/Wood/Cherry/CherryFence_10.png;CherryFence_11|Assets/Sprites/Wood/Cherry/CherryFence_11.png;CherryFence_12|Assets/Sprites/Wood/Cherry/CherryFence_12.png;CherryFence_13|Assets/Sprites/Wood/Cherry/CherryFence_13.png;CherryFence_14|Assets/Sprites/Wood/Cherry/CherryFence_14.png;CherryFence_15|Assets/Sprites/Wood/Cherry/CherryFence_15.png;CherryFence_icon|Assets/Sprites/Wood/Cherry/CherryFence_icon.png;CherryPlank_icon|Assets/Sprites/Wood/Cherry/CherryPlank_icon.png;CherryWall_0|Assets/Sprites/Wood/Cherry/CherryWall_0.png;CherryWall_1|Assets/Sprites/Wood/Cherry/CherryWall_1.png;CherryWall_2|Assets/Sprites/Wood/Cherry/CherryWall_2.png;CherryWall_3|Assets/Sprites/Wood/Cherry/CherryWall_3.png;CherryWall_4|Assets/Sprites/Wood/Cherry/CherryWall_4.png;CherryWall_5|Assets/Sprites/Wood/Cherry/CherryWall_5.png;CherryWall_6|Assets/Sprites/Wood/Cherry/CherryWall_6.png;CherryWall_7|Assets/Sprites/Wood/Cherry/CherryWall_7.png;CherryWall_8|Assets/Sprites/Wood/Cherry/CherryWall_8.png;CherryWall_9|Assets/Sprites/Wood/Cherry/CherryWall_9.png;CherryWall_10|Assets/Sprites/Wood/Cherry/CherryWall_10.png;CherryWall_11|Assets/Sprites/Wood/Cherry/CherryWall_11.png;CherryWall_12|Assets/Sprites/Wood/Cherry/CherryWall_12.png;CherryWall_13|Assets/Sprites/Wood/Cherry/CherryWall_13.png;CherryWall_14|Assets/Sprites/Wood/Cherry/CherryWall_14.png;CherryWall_15|Assets/Sprites/Wood/Cherry/CherryWall_15.png;CherryWood_icon|Assets/Sprites/Wood/Cherry/CherryWood_icon.png
+  assetBundleName: 
+  assetBundleVariant: 

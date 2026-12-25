@@ -1,0 +1,536 @@
+{
+  "Front": {
+    "sourceFrame": "idledown",
+    "frameSize": [
+      12,
+      18
+    ],
+    "pixelsPerUnit": 16,
+    "parts": {
+      "Leg_Left": {
+        "file": "Front/Leg_Left.png",
+        "size": [
+          5,
+          4
+        ],
+        "pivotPixels": [
+          3.0,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.6,
+          1.0
+        ],
+        "jointInFrame": [
+          4.0,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          -2.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          -0.125,
+          0.0
+        ],
+        "sortingOrder": 0
+      },
+      "Leg_Right": {
+        "file": "Front/Leg_Right.png",
+        "size": [
+          5,
+          4
+        ],
+        "pivotPixels": [
+          2.0,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.4,
+          1.0
+        ],
+        "jointInFrame": [
+          8.0,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          2.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.125,
+          0.0
+        ],
+        "sortingOrder": 0
+      },
+      "Torso": {
+        "file": "Front/Torso.png",
+        "size": [
+          8,
+          4
+        ],
+        "pivotPixels": [
+          4.0,
+          0.0
+        ],
+        "pivotNormalized": [
+          0.5,
+          0.0
+        ],
+        "jointInFrame": [
+          6.0,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          0.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.0,
+          0.0
+        ],
+        "sortingOrder": 1
+      },
+      "Arm_Left": {
+        "file": "Front/Arm_Left.png",
+        "size": [
+          4,
+          4
+        ],
+        "pivotPixels": [
+          2.5,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.625,
+          1.0
+        ],
+        "jointInFrame": [
+          2.5,
+          7.0
+        ],
+        "offsetFromTorsoPixels": [
+          -3.5,
+          3.0
+        ],
+        "offsetFromTorsoUnits": [
+          -0.21875,
+          0.1875
+        ],
+        "sortingOrder": 2
+      },
+      "Arm_Right": {
+        "file": "Front/Arm_Right.png",
+        "size": [
+          4,
+          4
+        ],
+        "pivotPixels": [
+          1.5,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.375,
+          1.0
+        ],
+        "jointInFrame": [
+          9.5,
+          7.0
+        ],
+        "offsetFromTorsoPixels": [
+          3.5,
+          3.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.21875,
+          0.1875
+        ],
+        "sortingOrder": 2
+      },
+      "Head": {
+        "file": "Front/Head.png",
+        "size": [
+          12,
+          10
+        ],
+        "pivotPixels": [
+          6.0,
+          0.0
+        ],
+        "pivotNormalized": [
+          0.5,
+          0.0
+        ],
+        "jointInFrame": [
+          6.0,
+          8.0
+        ],
+        "offsetFromTorsoPixels": [
+          0.0,
+          4.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.0,
+          0.25
+        ],
+        "sortingOrder": 3
+      }
+    }
+  },
+  "Back": {
+    "sourceFrame": "idleup",
+    "frameSize": [
+      12,
+      18
+    ],
+    "pixelsPerUnit": 16,
+    "parts": {
+      "Leg_Left": {
+        "file": "Back/Leg_Left.png",
+        "size": [
+          5,
+          4
+        ],
+        "pivotPixels": [
+          3.0,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.6,
+          1.0
+        ],
+        "jointInFrame": [
+          4.0,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          -2.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          -0.125,
+          0.0
+        ],
+        "sortingOrder": 0
+      },
+      "Leg_Right": {
+        "file": "Back/Leg_Right.png",
+        "size": [
+          5,
+          4
+        ],
+        "pivotPixels": [
+          2.0,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.4,
+          1.0
+        ],
+        "jointInFrame": [
+          8.0,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          2.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.125,
+          0.0
+        ],
+        "sortingOrder": 0
+      },
+      "Torso": {
+        "file": "Back/Torso.png",
+        "size": [
+          8,
+          4
+        ],
+        "pivotPixels": [
+          4.0,
+          0.0
+        ],
+        "pivotNormalized": [
+          0.5,
+          0.0
+        ],
+        "jointInFrame": [
+          6.0,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          0.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.0,
+          0.0
+        ],
+        "sortingOrder": 1
+      },
+      "Arm_Left": {
+        "file": "Back/Arm_Left.png",
+        "size": [
+          4,
+          4
+        ],
+        "pivotPixels": [
+          2.5,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.625,
+          1.0
+        ],
+        "jointInFrame": [
+          2.5,
+          7.0
+        ],
+        "offsetFromTorsoPixels": [
+          -3.5,
+          3.0
+        ],
+        "offsetFromTorsoUnits": [
+          -0.21875,
+          0.1875
+        ],
+        "sortingOrder": 2
+      },
+      "Arm_Right": {
+        "file": "Back/Arm_Right.png",
+        "size": [
+          4,
+          4
+        ],
+        "pivotPixels": [
+          1.5,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.375,
+          1.0
+        ],
+        "jointInFrame": [
+          9.5,
+          7.0
+        ],
+        "offsetFromTorsoPixels": [
+          3.5,
+          3.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.21875,
+          0.1875
+        ],
+        "sortingOrder": 2
+      },
+      "Head": {
+        "file": "Back/Head.png",
+        "size": [
+          12,
+          10
+        ],
+        "pivotPixels": [
+          6.0,
+          0.0
+        ],
+        "pivotNormalized": [
+          0.5,
+          0.0
+        ],
+        "jointInFrame": [
+          6.0,
+          8.0
+        ],
+        "offsetFromTorsoPixels": [
+          0.0,
+          4.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.0,
+          0.25
+        ],
+        "sortingOrder": 3
+      }
+    }
+  },
+  "Side": {
+    "sourceFrame": "Idleleft",
+    "frameSize": [
+      12,
+      18
+    ],
+    "pixelsPerUnit": 16,
+    "parts": {
+      "Arm_Back": {
+        "file": "Side/Arm_Back.png",
+        "size": [
+          4,
+          4
+        ],
+        "pivotPixels": [
+          2.0,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.5,
+          1.0
+        ],
+        "jointInFrame": [
+          10.0,
+          8.0
+        ],
+        "offsetFromTorsoPixels": [
+          5.5,
+          4.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.34375,
+          0.25
+        ],
+        "sortingOrder": 0
+      },
+      "Leg_Left": {
+        "file": "Side/Leg_Left.png",
+        "size": [
+          5,
+          4
+        ],
+        "pivotPixels": [
+          3.5,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.7,
+          1.0
+        ],
+        "jointInFrame": [
+          5.5,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          1.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.0625,
+          0.0
+        ],
+        "sortingOrder": 1
+      },
+      "Leg_Right": {
+        "file": "Side/Leg_Right.png",
+        "size": [
+          5,
+          4
+        ],
+        "pivotPixels": [
+          2.5,
+          4.0
+        ],
+        "pivotNormalized": [
+          0.5,
+          1.0
+        ],
+        "jointInFrame": [
+          8.5,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          4.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.25,
+          0.0
+        ],
+        "sortingOrder": 1
+      },
+      "Torso": {
+        "file": "Side/Torso.png",
+        "size": [
+          9,
+          5
+        ],
+        "pivotPixels": [
+          4.5,
+          1.0
+        ],
+        "pivotNormalized": [
+          0.5,
+          0.2
+        ],
+        "jointInFrame": [
+          4.5,
+          4.0
+        ],
+        "offsetFromTorsoPixels": [
+          0.0,
+          0.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.0,
+          0.0
+        ],
+        "sortingOrder": 2
+      },
+      "Arm_Front": {
+        "file": "Side/Arm_Front.png",
+        "size": [
+          4,
+          3
+        ],
+        "pivotPixels": [
+          1.5,
+          3.0
+        ],
+        "pivotNormalized": [
+          0.375,
+          1.0
+        ],
+        "jointInFrame": [
+          6.5,
+          7.0
+        ],
+        "offsetFromTorsoPixels": [
+          2.0,
+          3.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.125,
+          0.1875
+        ],
+        "sortingOrder": 3
+      },
+      "Head": {
+        "file": "Side/Head.png",
+        "size": [
+          11,
+          10
+        ],
+        "pivotPixels": [
+          6.0,
+          0.0
+        ],
+        "pivotNormalized": [
+          0.545455,
+          0.0
+        ],
+        "jointInFrame": [
+          6.0,
+          8.0
+        ],
+        "offsetFromTorsoPixels": [
+          1.5,
+          4.0
+        ],
+        "offsetFromTorsoUnits": [
+          0.09375,
+          0.25
+        ],
+        "sortingOrder": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,1029 @@
+fileFormatVersion: 2
+guid: 042c7a2d392ca864087d075a6a0326c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2462389766866059068
+    second: Birch_0
+  - first:
+      213: 724724960195498225
+    second: Birch_1
+  - first:
+      213: -4382238414564435813
+    second: Birch_2
+  - first:
+      213: 954413499404708136
+    second: Birch_3
+  - first:
+      213: 282469550591964805
+    second: Birch_4
+  - first:
+      213: 2161810125182777486
+    second: Birch_5
+  - first:
+      213: 251678406441390177
+    second: Birch_6
+  - first:
+      213: -6698248435992608295
+    second: Birch_7
+  - first:
+      213: -4832349722947006573
+    second: Birch_8
+  - first:
+      213: 3049727229216680218
+    second: Birch_9
+  - first:
+      213: -7516848122364260860
+    second: Birch_10
+  - first:
+      213: -1361972929114314917
+    second: Birch_11
+  - first:
+      213: 8851259159842359853
+    second: Birch_12
+  - first:
+      213: -6739149947476264529
+    second: Birch_13
+  - first:
+      213: -2006164836731189554
+    second: Birch_14
+  - first:
+      213: -8201810961430592768
+    second: Birch_15
+  - first:
+      213: 466908863999415046
+    second: Birch_16
+  - first:
+      213: 3070867316497145988
+    second: Birch_17
+  - first:
+      213: 1067244841921079052
+    second: Birch_18
+  - first:
+      213: -7993532847060422357
+    second: Birch_19
+  - first:
+      213: -8068109199878183456
+    second: Birch_20
+  - first:
+      213: 635129195965008670
+    second: Birch_21
+  - first:
+      213: -8938272233961925799
+    second: Birch_22
+  - first:
+      213: 6694659090876329068
+    second: Birch_23
+  - first:
+      213: -8662122799159449938
+    second: Birch_24
+  - first:
+      213: 2453349789019810398
+    second: Birch_25
+  - first:
+      213: -3637166916570224838
+    second: Birch_26
+  - first:
+      213: -2703403790157644383
+    second: Birch_27
+  - first:
+      213: -2392407945386813113
+    second: Birch_28
+  - first:
+      213: 6472338528748491576
+    second: Birch_29
+  - first:
+      213: 944725919469913753
+    second: Birch_30
+  - first:
+      213: 1786505261644323672
+    second: Birch_31
+  - first:
+      213: 7585799209028832478
+    second: Birch_32
+  - first:
+      213: -5440828343177965796
+    second: Birch_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BirchFence_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802107856d21aed41b7e09ab20261ecc
+      internalID: -230539607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49883158e3a7a4f46b19c419f0f84b2f
+      internalID: 1316679419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7817d0a17c9d0bc41b0822340b9e62e9
+      internalID: -574335607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e11315bd9c42f4e8a20b6db9d51cee
+      internalID: -951620121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2646333c2cbfb2145b10e58a102d2a1a
+      internalID: -1500400120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d24466716880409419fba05f93ec85a6
+      internalID: -1085403693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b52c78e41bca12499bc984635e7060b
+      internalID: -743699313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03670b2a77de1bc42acf8bcdc9de604d
+      internalID: 1845726009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f199ca1316d059649b694b9eb565e100
+      internalID: 591539724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2bb64251805f534fabd4f16b91d7ed3
+      internalID: 35996480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7711a4abd2195374294fa426a788c630
+      internalID: -1068115018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ac01f47c638514bafc736a3a3c35e8
+      internalID: 514693600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6e6faf2e96e13419aa034af97fac70
+      internalID: 2128173685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c9109271c62184b9be7bda211d5173
+      internalID: 394370753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 297b918b9336c044b92acc5db8aaea37
+      internalID: -1961352521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 52
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e391d392b4690be4bbac69135c130056
+      internalID: -1612240945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchFence_icon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2dd9e07be02bb49ad86d8505bbb9e3
+      internalID: -30724041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchPlank_icon
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 34
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25c0cf8dbbdc921408dba1a625182541
+      internalID: 1976022635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb5b77ecb4a45944a8346d915c91cd95
+      internalID: -1369953694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41c72f8b6ed212b46aa4f3ac6a1bb485
+      internalID: 654471818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12d5dd06ad289424aa66ca418c2a12a5
+      internalID: -576818587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b6dfff13de56a48b80af52b8f27e8b
+      internalID: -584744252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8e1b8729fa77bc4e85b271b2993f627
+      internalID: -1218291678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca3305890392de64380b5278609065b2
+      internalID: 121354901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd42e898db55494493e22911c48e72a
+      internalID: 664962744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60087a09dce115e4092e074f17f4d2f2
+      internalID: 349130938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bea4e736fe12df94084af938c1d023af
+      internalID: 161104924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 525b6c020a273034182aa22057c92d53
+      internalID: 1861457193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b244743370a1c8947a1c6f4b90d7f030
+      internalID: -2075285270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51eb1bccc6617d24da30e190f10865f4
+      internalID: -1849697925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32bcf69fcbc9fa44ab1ec83aba00a9ab
+      internalID: -1121681942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 736628d327c13e444a19b5550dae4557
+      internalID: 1734391709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904fbb4d312e6f44fbd5b3137abfb2f1
+      internalID: 1999344634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirchWall_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abcda310d0108ba40a43dff9573ba922
+      internalID: -1570572606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f37ee74096df3c04a9cbc8c864d7a94f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 62a877930d830a94d829ee1f3e69247b, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BirchFence_0: -230539607
+      BirchFence_1: 1316679419
+      BirchFence_10: -1068115018
+      BirchFence_11: 514693600
+      BirchFence_12: 2128173685
+      BirchFence_13: 394370753
+      BirchFence_14: -1961352521
+      BirchFence_15: -1612240945
+      BirchFence_2: -574335607
+      BirchFence_3: -951620121
+      BirchFence_4: -1500400120
+      BirchFence_5: -1085403693
+      BirchFence_6: -743699313
+      BirchFence_7: 1845726009
+      BirchFence_8: 591539724
+      BirchFence_9: 35996480
+      BirchFence_icon: -30724041
+      BirchPlank_icon: 1976022635
+      BirchWall_0: -1369953694
+      BirchWall_1: 654471818
+      BirchWall_10: -2075285270
+      BirchWall_11: -1849697925
+      BirchWall_12: -1121681942
+      BirchWall_13: 1734391709
+      BirchWall_14: 1999344634
+      BirchWall_15: -1570572606
+      BirchWall_2: -576818587
+      BirchWall_3: -584744252
+      BirchWall_4: -1218291678
+      BirchWall_5: 121354901
+      BirchWall_6: 664962744
+      BirchWall_7: 349130938
+      BirchWall_8: 161104924
+      BirchWall_9: 1861457193
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;BirchFence_0|Assets/Sprites/Wood/Birch/BirchFence_0.png;BirchFence_1|Assets/Sprites/Wood/Birch/BirchFence_1.png;BirchFence_2|Assets/Sprites/Wood/Birch/BirchFence_2.png;BirchFence_3|Assets/Sprites/Wood/Birch/BirchFence_3.png;BirchFence_4|Assets/Sprites/Wood/Birch/BirchFence_4.png;BirchFence_5|Assets/Sprites/Wood/Birch/BirchFence_5.png;BirchFence_6|Assets/Sprites/Wood/Birch/BirchFence_6.png;BirchFence_7|Assets/Sprites/Wood/Birch/BirchFence_7.png;BirchFence_8|Assets/Sprites/Wood/Birch/BirchFence_8.png;BirchFence_9|Assets/Sprites/Wood/Birch/BirchFence_9.png;BirchFence_10|Assets/Sprites/Wood/Birch/BirchFence_10.png;BirchFence_11|Assets/Sprites/Wood/Birch/BirchFence_11.png;BirchFence_12|Assets/Sprites/Wood/Birch/BirchFence_12.png;BirchFence_13|Assets/Sprites/Wood/Birch/BirchFence_13.png;BirchFence_14|Assets/Sprites/Wood/Birch/BirchFence_14.png;BirchFence_15|Assets/Sprites/Wood/Birch/BirchFence_15.png;BirchFence_icon|Assets/Sprites/Wood/Birch/BirchFence_icon.png;BirchPlank_icon|Assets/Sprites/Wood/Birch/BirchPlank_icon.png;BirchWall_0|Assets/Sprites/Wood/Birch/BirchWall_0.png;BirchWall_1|Assets/Sprites/Wood/Birch/BirchWall_1.png;BirchWall_2|Assets/Sprites/Wood/Birch/BirchWall_2.png;BirchWall_3|Assets/Sprites/Wood/Birch/BirchWall_3.png;BirchWall_4|Assets/Sprites/Wood/Birch/BirchWall_4.png;BirchWall_5|Assets/Sprites/Wood/Birch/BirchWall_5.png;BirchWall_6|Assets/Sprites/Wood/Birch/BirchWall_6.png;BirchWall_7|Assets/Sprites/Wood/Birch/BirchWall_7.png;BirchWall_8|Assets/Sprites/Wood/Birch/BirchWall_8.png;BirchWall_9|Assets/Sprites/Wood/Birch/BirchWall_9.png;BirchWall_10|Assets/Sprites/Wood/Birch/BirchWall_10.png;BirchWall_11|Assets/Sprites/Wood/Birch/BirchWall_11.png;BirchWall_12|Assets/Sprites/Wood/Birch/BirchWall_12.png;BirchWall_13|Assets/Sprites/Wood/Birch/BirchWall_13.png;BirchWall_14|Assets/Sprites/Wood/Birch/BirchWall_14.png;BirchWall_15|Assets/Sprites/Wood/Birch/BirchWall_15.png
+  assetBundleName: 
+  assetBundleVariant: 

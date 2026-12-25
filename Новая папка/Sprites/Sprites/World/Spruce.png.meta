@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: 74134933ccef87a46b34b05d1492f348
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3549203890467312553
+    second: Spruce_0
+  - first:
+      213: 3579539810297671808
+    second: Spruce_1
+  - first:
+      213: 6860661994336155712
+    second: Spruce_2
+  - first:
+      213: -8492415163942594938
+    second: Spruce_3
+  - first:
+      213: 7125351625428837123
+    second: Spruce_4
+  - first:
+      213: 6513007287316010202
+    second: Spruce_5
+  - first:
+      213: 730205646541710128
+    second: Spruce_6
+  - first:
+      213: 1709968606801807160
+    second: Spruce_7
+  - first:
+      213: -1593471159790761370
+    second: Spruce_8
+  - first:
+      213: 4080082413843663636
+    second: Spruce_9
+  - first:
+      213: 4577030703501720713
+    second: Spruce_10
+  - first:
+      213: -581620807020992638
+    second: Spruce_11
+  - first:
+      213: 930117670430354027
+    second: Spruce_12
+  - first:
+      213: 6112913440425855874
+    second: Spruce_13
+  - first:
+      213: 1869979779158853583
+    second: Spruce_14
+  - first:
+      213: 5245592570716947615
+    second: Spruce_15
+  - first:
+      213: -57423795782439210
+    second: Spruce_16
+  - first:
+      213: -8078206777688722660
+    second: Spruce_17
+  - first:
+      213: 2243718415317603910
+    second: Spruce_18
+  - first:
+      213: -5901043880015925211
+    second: Spruce_19
+  - first:
+      213: 9168137861899485442
+    second: Spruce_20
+  - first:
+      213: -8433555585651826483
+    second: Spruce_21
+  - first:
+      213: -3643223530458557185
+    second: Spruce_22
+  - first:
+      213: 8179694649620396615
+    second: Spruce_23
+  - first:
+      213: -7905013434103362203
+    second: Spruce_24
+  - first:
+      213: -5611407410430140395
+    second: Spruce_25
+  - first:
+      213: 5389903558018298699
+    second: Spruce_26
+  - first:
+      213: 4873687809846138692
+    second: Spruce_27
+  - first:
+      213: 8062882003600962218
+    second: Spruce_28
+  - first:
+      213: -1170074212660592052
+    second: Spruce_29
+  - first:
+      213: -2443896045178056316
+    second: Spruce_30
+  - first:
+      213: 293429626425146648
+    second: Spruce_31
+  - first:
+      213: 737651957934536308
+    second: Spruce_32
+  - first:
+      213: 5700575061145291856
+    second: Spruce_33
+  - first:
+      213: -5404271558603119539
+    second: Spruce_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.25}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpruceFence_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b1a7e45d2ca37f46818e8da8124d0aa
+      internalID: 299573520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a66dc751ea5e59344ad118a8c3beb059
+      internalID: 622823844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 540fc660fd62a514c9fbcbd7ad913399
+      internalID: 303550920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff4ec2635b5f753429c7746b8b17dee7
+      internalID: -365447340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5888751c254c747a640bb15864a8a4
+      internalID: -382591283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47ac6722f36d1246a01c0d5b06b6cfe
+      internalID: 1888488750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 121ec4fdd78044447809933b41db3948
+      internalID: -1830399169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66cd8b0bb645d464f9947885efb091ee
+      internalID: 471385848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6d005492fce88947828fb5d97f99b0e
+      internalID: -322753247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299cac8c762342f48bfdc60e021484fd
+      internalID: -635485187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91422ce922f557c43ac9d005ff8b3ee4
+      internalID: -1217449401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda28be4bc1ed7640876fda4fe1b5fdd
+      internalID: -1633897350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2053a4f90f6d6e74a823cf04a8aed0b5
+      internalID: 487626178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe03fd0596a501849b7b7c923918b386
+      internalID: 713618092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18bfe5dfa908f4b418a00972454ae22e
+      internalID: 117321462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 70
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1601b04ee7ec824aadcac392db1f876
+      internalID: 284975877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceFence_icon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 837c9b0902a54534b8fb7ec184c2eaf7
+      internalID: -1556954817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SprucePlank_icon
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 52
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5203339e8224a41478f1c65f634588c1
+      internalID: 379573052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 126c4109a9d518246be03dff219bdfa7
+      internalID: 1145540555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b7a37fb6bd2c447ba9a7773682b585
+      internalID: 194042458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e248fb998af2342b47fd66509a322a
+      internalID: 1060117392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c04d4a7d75448a4daffe173fc4995e8
+      internalID: -1781056138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd2190647296bf24a8d0e7c85cbcc323
+      internalID: 2066352751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6525d9d979e26af4baa92ba9eb19efd2
+      internalID: 1796203832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ee2538c469bb034791858ef4e4f5636
+      internalID: -1840288989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d534f85d4607b8428260cddc06965e6
+      internalID: 131025916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19bcba54877de2141b5ae7802e8e8638
+      internalID: -774279438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 400960a5b7dd9cb49b3da777c13f409f
+      internalID: 1819580654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb9ec78d4e4ef44cad1af794ba03fe0
+      internalID: 302520019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_11
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37e5dc77f1c962b46a58f39cc5da2e4d
+      internalID: -1379840278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f075354ea6c626c45bab237455879636
+      internalID: -1314312971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_13
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 223cd25d0d212ff48aa344febd31276d
+      internalID: 1049858969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_14
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25480c3bad6e55c4eb8d216135983133
+      internalID: 333012069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWall_15
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 18
+        width: 16
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f712fd6913b4946bdecd9432d24b4b
+      internalID: -1690662022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpruceWood_icon
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 199248a505b441e4f928d2a9856fae38
+      internalID: 1747917798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a096a815881ecf041b46aa37d6eb602b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: e67127288af558f4e806ae6b23d64ef9, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpruceFence_0: 299573520
+      SpruceFence_1: 622823844
+      SpruceFence_10: -1217449401
+      SpruceFence_11: -1633897350
+      SpruceFence_12: 487626178
+      SpruceFence_13: 713618092
+      SpruceFence_14: 117321462
+      SpruceFence_15: 284975877
+      SpruceFence_2: 303550920
+      SpruceFence_3: -365447340
+      SpruceFence_4: -382591283
+      SpruceFence_5: 1888488750
+      SpruceFence_6: -1830399169
+      SpruceFence_7: 471385848
+      SpruceFence_8: -322753247
+      SpruceFence_9: -635485187
+      SpruceFence_icon: -1556954817
+      SprucePlank_icon: 379573052
+      SpruceWall_0: 1145540555
+      SpruceWall_1: 194042458
+      SpruceWall_10: 302520019
+      SpruceWall_11: -1379840278
+      SpruceWall_12: -1314312971
+      SpruceWall_13: 1049858969
+      SpruceWall_14: 333012069
+      SpruceWall_15: -1690662022
+      SpruceWall_2: 1060117392
+      SpruceWall_3: -1781056138
+      SpruceWall_4: 2066352751
+      SpruceWall_5: 1796203832
+      SpruceWall_6: -1840288989
+      SpruceWall_7: 131025916
+      SpruceWall_8: -774279438
+      SpruceWall_9: 1819580654
+      SpruceWood_icon: 1747917798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;SpruceFence_0|Assets/Sprites/Wood/Spruce/SpruceFence_0.png;SpruceFence_1|Assets/Sprites/Wood/Spruce/SpruceFence_1.png;SpruceFence_2|Assets/Sprites/Wood/Spruce/SpruceFence_2.png;SpruceFence_3|Assets/Sprites/Wood/Spruce/SpruceFence_3.png;SpruceFence_4|Assets/Sprites/Wood/Spruce/SpruceFence_4.png;SpruceFence_5|Assets/Sprites/Wood/Spruce/SpruceFence_5.png;SpruceFence_6|Assets/Sprites/Wood/Spruce/SpruceFence_6.png;SpruceFence_7|Assets/Sprites/Wood/Spruce/SpruceFence_7.png;SpruceFence_8|Assets/Sprites/Wood/Spruce/SpruceFence_8.png;SpruceFence_9|Assets/Sprites/Wood/Spruce/SpruceFence_9.png;SpruceFence_10|Assets/Sprites/Wood/Spruce/SpruceFence_10.png;SpruceFence_11|Assets/Sprites/Wood/Spruce/SpruceFence_11.png;SpruceFence_12|Assets/Sprites/Wood/Spruce/SpruceFence_12.png;SpruceFence_13|Assets/Sprites/Wood/Spruce/SpruceFence_13.png;SpruceFence_14|Assets/Sprites/Wood/Spruce/SpruceFence_14.png;SpruceFence_15|Assets/Sprites/Wood/Spruce/SpruceFence_15.png;SpruceFence_icon|Assets/Sprites/Wood/Spruce/SpruceFence_icon.png;SprucePlank_icon|Assets/Sprites/Wood/Spruce/SprucePlank_icon.png;SpruceWall_0|Assets/Sprites/Wood/Spruce/SpruceWall_0.png;SpruceWall_1|Assets/Sprites/Wood/Spruce/SpruceWall_1.png;SpruceWall_2|Assets/Sprites/Wood/Spruce/SpruceWall_2.png;SpruceWall_3|Assets/Sprites/Wood/Spruce/SpruceWall_3.png;SpruceWall_4|Assets/Sprites/Wood/Spruce/SpruceWall_4.png;SpruceWall_5|Assets/Sprites/Wood/Spruce/SpruceWall_5.png;SpruceWall_6|Assets/Sprites/Wood/Spruce/SpruceWall_6.png;SpruceWall_7|Assets/Sprites/Wood/Spruce/SpruceWall_7.png;SpruceWall_8|Assets/Sprites/Wood/Spruce/SpruceWall_8.png;SpruceWall_9|Assets/Sprites/Wood/Spruce/SpruceWall_9.png;SpruceWall_10|Assets/Sprites/Wood/Spruce/SpruceWall_10.png;SpruceWall_11|Assets/Sprites/Wood/Spruce/SpruceWall_11.png;SpruceWall_12|Assets/Sprites/Wood/Spruce/SpruceWall_12.png;SpruceWall_13|Assets/Sprites/Wood/Spruce/SpruceWall_13.png;SpruceWall_14|Assets/Sprites/Wood/Spruce/SpruceWall_14.png;SpruceWall_15|Assets/Sprites/Wood/Spruce/SpruceWall_15.png;SpruceWood_icon|Assets/Sprites/Wood/Spruce/SpruceWood_icon.png
+  assetBundleName: 
+  assetBundleVariant: 

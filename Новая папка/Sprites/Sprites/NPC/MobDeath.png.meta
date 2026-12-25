@@ -1,0 +1,853 @@
+fileFormatVersion: 2
+guid: 6e967b38d9bb2004e85fe758134ec64a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7144157696029558094
+    second: MobDeath_0
+  - first:
+      213: -7368562792294226197
+    second: MobDeath_1
+  - first:
+      213: -1962836075115839749
+    second: MobDeath_2
+  - first:
+      213: 2528506276920957128
+    second: MobDeath_3
+  - first:
+      213: 3812088011253835249
+    second: MobDeath_4
+  - first:
+      213: -3664449602754487882
+    second: MobDeath_5
+  - first:
+      213: 7718431099442534895
+    second: MobDeath_6
+  - first:
+      213: -2525908726729542019
+    second: MobDeath_7
+  - first:
+      213: 8023884028325212690
+    second: MobDeath_8
+  - first:
+      213: -1563715032528409354
+    second: MobDeath_9
+  - first:
+      213: -5289230041728185927
+    second: MobDeath_10
+  - first:
+      213: 2671481615064732674
+    second: MobDeath_11
+  - first:
+      213: -5937569283704826019
+    second: MobDeath_12
+  - first:
+      213: -4979634098675941157
+    second: MobDeath_13
+  - first:
+      213: 2095903076231257405
+    second: MobDeath_14
+  - first:
+      213: -4447352678156951498
+    second: MobDeath_15
+  - first:
+      213: -4223977369373343618
+    second: MobDeath_16
+  - first:
+      213: 7247493598705287314
+    second: MobDeath_17
+  - first:
+      213: -1151815203388949982
+    second: MobDeath_18
+  - first:
+      213: -1832374658831844515
+    second: MobDeath_19
+  - first:
+      213: 3412752629232686658
+    second: MobDeath_20
+  - first:
+      213: -7500089823786653731
+    second: MobDeath_21
+  - first:
+      213: 8535071175566032887
+    second: MobDeath_22
+  - first:
+      213: 3091435917597254965
+    second: MobDeath_23
+  - first:
+      213: 5627083290908537705
+    second: MobDeath_24
+  - first:
+      213: -2661380024277767851
+    second: MobDeath_25
+  - first:
+      213: -8847571389087034834
+    second: MobDeath_26
+  - first:
+      213: 6667760031214448806
+    second: MobDeath_27
+  - first:
+      213: 8271308512383478383
+    second: MobDeath_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Birch_sprout_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9032b1e5095d8842a2b98e40d435e87
+      internalID: -241973540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Birch_sprout_death_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 152
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 413f34eebafa4944ebec9b415d770c9f
+      internalID: -828760212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Birch_sprout_death_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 152
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71ef8111273173b48afdb92fd5849586
+      internalID: 1318475412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deer_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 32
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d225827615f4374cb46f9ecd7e0c317
+      internalID: 107580294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deer_death_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 116
+        width: 32
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 404b18dd134c9a145adaa3cb19f042cb
+      internalID: 429229189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deer_death_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 116
+        width: 32
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22091f6f83311fc4a9931b770e5a48bd
+      internalID: -1106031392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pig_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 40
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e53fd743c49b2754796ff36f0411fe1c
+      internalID: 1682487633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pig_death_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 98
+        width: 40
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f9dbd75bba3294da8bb0b97eb7a3a3
+      internalID: 945709748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pig_death_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 98
+        width: 40
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a243b921e383944ea989569717dd214
+      internalID: 1044847581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rabbit_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 22
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdcb0b45868170a459e67fc0214dbc1e
+      internalID: 81357055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rabbit_death_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 76
+        width: 22
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67e30b0f5c50a0468ca3a56762aee26
+      internalID: 1546618009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rabbit_death_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 76
+        width: 22
+        height: 20
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 236e11f4239b58a4c8a7c297a5939a46
+      internalID: -1484175202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cherry_sprout_death_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 76
+        width: 12
+        height: 20
+      alignment: 9
+      pivot: {x: 0.503937, y: 0.0070856004}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0d24928262a82648937c935f6338878
+      internalID: -1543609852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cherry_sprout_death_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 76
+        width: 12
+        height: 20
+      alignment: 9
+      pivot: {x: 0.503937, y: 0.0070856004}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 573fe183015773443858b1aee81c973c
+      internalID: -1247324520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cherry_sprout_death_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 76
+        width: 12
+        height: 20
+      alignment: 9
+      pivot: {x: 0.503937, y: 0.0070856004}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9150ac49dc38319408b4807e7a1d68de
+      internalID: 143558511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oak_sprout_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af7722b68b2ade4aa4e7eca4cd8d8c4
+      internalID: -639109334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oak_sprout_death_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 48
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a96dcf935d697439c97f789a428983
+      internalID: 1832398427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: oak_sprout_death_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 48
+        width: 16
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4288d0c3a5aab2149a48f75a27344501
+      internalID: 454666465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: palm_sprout_death_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 46
+        width: 21
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a957d17ab1f024f921c89b24031b5a
+      internalID: 233685243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: palm_sprout_death_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 46
+        width: 21
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e22692becf491f40880a2fd18805fec
+      internalID: -1640385850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: palm_sprout_death_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 46
+        width: 21
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2975e6c3ab168414f8c0da982ff8c07f
+      internalID: -927402527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: small_pig_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 35
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c187d7212ef06ec498bf0225a248225f
+      internalID: -1524200679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: small_pig_death_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 30
+        width: 35
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ebd83d7bff021e46ac56a3c5a26e315
+      internalID: 1667561856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: small_pig_death_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 30
+        width: 35
+        height: 14
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a25609e7686ca243b16723308aee2df
+      internalID: 1338191315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spruce_sprout_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 17
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79deca649864034e829aa2c189614b3
+      internalID: -344057483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spruce_sprout_death_1
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 17
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cfa4ff16dab3b04681a13a0c855a164
+      internalID: 823579657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spruce_sprout_death_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 17
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a56af8c4c4d8e446baa79e444878c61
+      internalID: -1988713434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d84a07c603224b4f978e944acc64269
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: c845854d8d28f874dba512d6772cb12d, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Birch_sprout_death_0: -241973540
+      Birch_sprout_death_1: -828760212
+      Birch_sprout_death_2: 1318475412
+      Deer_death_0: 107580294
+      Deer_death_1: 429229189
+      Deer_death_2: -1106031392
+      Pig_death_0: 1682487633
+      Pig_death_1: 945709748
+      Pig_death_2: 1044847581
+      Rabbit_death_0: 81357055
+      Rabbit_death_1: 1546618009
+      Rabbit_death_2: -1484175202
+      cherry_sprout_death_0: -1543609852
+      cherry_sprout_death_1: -1247324520
+      cherry_sprout_death_2: 143558511
+      oak_sprout_death_0: -639109334
+      oak_sprout_death_1: 1832398427
+      oak_sprout_death_2: 454666465
+      palm_sprout_death_0: 233685243
+      palm_sprout_death_1: -1640385850
+      palm_sprout_death_2: -927402527
+      small_pig_death_0: -1524200679
+      small_pig_death_1: 1667561856
+      small_pig_death_2: 1338191315
+      spruce_sprout_death_0: -344057483
+      spruce_sprout_death_1: 823579657
+      spruce_sprout_death_2: -1988713434
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: SpriteSheet;Birch_sprout_death_0|Assets/Sprites/NPC/Death/Birch_sprout_death_0.png;Birch_sprout_death_1|Assets/Sprites/NPC/Death/Birch_sprout_death_1.png;Birch_sprout_death_2|Assets/Sprites/NPC/Death/Birch_sprout_death_2.png;Deer_death_0|Assets/Sprites/NPC/Death/Deer_death_0.png;Deer_death_1|Assets/Sprites/NPC/Death/Deer_death_1.png;Deer_death_2|Assets/Sprites/NPC/Death/Deer_death_2.png;Pig_death_0|Assets/Sprites/NPC/Death/Pig_death_0.png;Pig_death_1|Assets/Sprites/NPC/Death/Pig_death_1.png;Pig_death_2|Assets/Sprites/NPC/Death/Pig_death_2.png;Rabbit_death_0|Assets/Sprites/NPC/Death/Rabbit_death_0.png;Rabbit_death_1|Assets/Sprites/NPC/Death/Rabbit_death_1.png;Rabbit_death_2|Assets/Sprites/NPC/Death/Rabbit_death_2.png;cherry_sprout_death_0|Assets/Sprites/NPC/Death/cherry_sprout_death_0.png;cherry_sprout_death_1|Assets/Sprites/NPC/Death/cherry_sprout_death_1.png;cherry_sprout_death_2|Assets/Sprites/NPC/Death/cherry_sprout_death_2.png;oak_sprout_death_0|Assets/Sprites/NPC/Death/oak_sprout_death_0.png;oak_sprout_death_1|Assets/Sprites/NPC/Death/oak_sprout_death_1.png;oak_sprout_death_2|Assets/Sprites/NPC/Death/oak_sprout_death_2.png;palm_sprout_death_0|Assets/Sprites/NPC/Death/palm_sprout_death_0.png;palm_sprout_death_1|Assets/Sprites/NPC/Death/palm_sprout_death_1.png;palm_sprout_death_2|Assets/Sprites/NPC/Death/palm_sprout_death_2.png;small_pig_death_0|Assets/Sprites/NPC/Death/small_pig_death_0.png;small_pig_death_1|Assets/Sprites/NPC/Death/small_pig_death_1.png;small_pig_death_2|Assets/Sprites/NPC/Death/small_pig_death_2.png;spruce_sprout_death_0|Assets/Sprites/NPC/Death/spruce_sprout_death_0.png;spruce_sprout_death_1|Assets/Sprites/NPC/Death/spruce_sprout_death_1.png;spruce_sprout_death_2|Assets/Sprites/NPC/Death/spruce_sprout_death_2.png
+  assetBundleName: 
+  assetBundleVariant: 
